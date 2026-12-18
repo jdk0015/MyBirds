@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "knobbelzwaan",
+    "dutchName": "Knobbelzwaan",
+    "scientificName": "Cygnus olor",
+    "category": "Water"
+  },
+  {
+    "id": "wilde-zwaan",
+    "dutchName": "Wilde zwaan",
+    "scientificName": "Cygnus cygnus",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-zwaan",
+    "dutchName": "Kleine zwaan",
+    "scientificName": "Cygnus columbianus",
+    "category": "Water"
+  },
+  {
+    "id": "taigarietgans",
+    "dutchName": "Taigarietgans",
+    "scientificName": "Anser fabalis",
+    "category": "Water"
+  },
+  {
+    "id": "toendrarietgans",
+    "dutchName": "Toendrarietgans",
+    "scientificName": "Anser serrirostris",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-rietgans",
+    "dutchName": "Kleine rietgans",
+    "scientificName": "Anser brachyrhynchus",
+    "category": "Water"
+  },
+  {
+    "id": "kolgans",
+    "dutchName": "Kolgans",
+    "scientificName": "Anser albifrons",
+    "category": "Water"
+  },
+  {
+    "id": "dwerggans",
+    "dutchName": "Dwerggans",
+    "scientificName": "Anser erythropus",
+    "category": "Water"
+  },
+  {
+    "id": "grauwe-gans",
+    "dutchName": "Grauwe gans",
+    "scientificName": "Anser anser",
+    "category": "Water"
+  },
+  {
+    "id": "canadese-gans",
+    "dutchName": "Canadese gans",
+    "scientificName": "Branta canadensis",
+    "category": "Water"
+  },
+  {
+    "id": "brandgans",
+    "dutchName": "Brandgans",
+    "scientificName": "Branta leucopsis",
+    "category": "Water"
+  },
+  {
+    "id": "rotgans",
+    "dutchName": "Rotgans",
+    "scientificName": "Branta bernicla",
+    "category": "Water"
+  },
+  {
+    "id": "roodhalsgans",
+    "dutchName": "Roodhalsgans",
+    "scientificName": "Branta ruficollis",
+    "category": "Water"
+  },
+  {
+    "id": "nijlgans",
+    "dutchName": "Nijlgans",
+    "scientificName": "Alopochen aegyptiaca",
+    "category": "Water"
+  },
+  {
+    "id": "casarca",
+    "dutchName": "Casarca",
+    "scientificName": "Tadorna ferruginea",
+    "category": "Water"
+  },
+  {
+    "id": "bergeend",
+    "dutchName": "Bergeend",
+    "scientificName": "Tadorna tadorna",
+    "category": "Water"
+  },
+  {
+    "id": "mandarijneend",
+    "dutchName": "Mandarijneend",
+    "scientificName": "Aix galericulata",
+    "category": "Water"
+  },
+  {
+    "id": "smient",
+    "dutchName": "Smient",
+    "scientificName": "Mareca penelope",
+    "category": "Water"
+  },
+  {
+    "id": "krakeend",
+    "dutchName": "Krakeend",
+    "scientificName": "Mareca strepera",
+    "category": "Water"
+  },
+  {
+    "id": "wintertaling",
+    "dutchName": "Wintertaling",
+    "scientificName": "Anas crecca",
+    "category": "Water"
+  },
+  {
+    "id": "wilde-eend",
+    "dutchName": "Wilde eend",
+    "scientificName": "Anas platyrhynchos",
+    "category": "Water"
+  },
+  {
+    "id": "pijlstaart",
+    "dutchName": "Pijlstaart",
+    "scientificName": "Anas acuta",
+    "category": "Water"
+  },
+  {
+    "id": "zomertaling",
+    "dutchName": "Zomertaling",
+    "scientificName": "Spatula querquedula",
+    "category": "Water"
+  },
+  {
+    "id": "slobeend",
+    "dutchName": "Slobeend",
+    "scientificName": "Spatula clypeata",
+    "category": "Water"
+  },
+  {
+    "id": "marmereend",
+    "dutchName": "Marmereend",
+    "scientificName": "Marmaronetta angustirostris",
+    "category": "Water"
+  },
+  {
+    "id": "krooneend",
+    "dutchName": "Krooneend",
+    "scientificName": "Netta rufina",
+    "category": "Water"
+  },
+  {
+    "id": "tafeleend",
+    "dutchName": "Tafeleend",
+    "scientificName": "Aythya ferina",
+    "category": "Water"
+  },
+  {
+    "id": "witoogeend",
+    "dutchName": "Witoogeend",
+    "scientificName": "Aythya nyroca",
+    "category": "Water"
+  },
+  {
+    "id": "kuifeend",
+    "dutchName": "Kuifeend",
+    "scientificName": "Aythya fuligula",
+    "category": "Water"
+  },
+  {
+    "id": "topper",
+    "dutchName": "Topper",
+    "scientificName": "Aythya marila",
+    "category": "Water"
+  },
+  {
+    "id": "eider",
+    "dutchName": "Eider",
+    "scientificName": "Somateria mollissima",
+    "category": "Water"
+  },
+  {
+    "id": "koningseider",
+    "dutchName": "Koningseider",
+    "scientificName": "Somateria spectabilis",
+    "category": "Water"
+  },
+  {
+    "id": "stellers-eider",
+    "dutchName": "Stellers eider",
+    "scientificName": "Polysticta stelleri",
+    "category": "Water"
+  },
+  {
+    "id": "harlekijneend",
+    "dutchName": "Harlekijneend",
+    "scientificName": "Histrionicus histrionicus",
+    "category": "Water"
+  },
+  {
+    "id": "ijseend",
+    "dutchName": "IJseend",
+    "scientificName": "Clangula hyemalis",
+    "category": "Water"
+  },
+  {
+    "id": "zwarte-zee-eend",
+    "dutchName": "Zwarte zee-eend",
+    "scientificName": "Melanitta nigra",
+    "category": "Water"
+  },
+  {
+    "id": "grote-zee-eend",
+    "dutchName": "Grote zee-eend",
+    "scientificName": "Melanitta fusca",
+    "category": "Water"
+  },
+  {
+    "id": "brilzee-eend",
+    "dutchName": "Brilzee-eend",
+    "scientificName": "Melanitta perspicillata",
+    "category": "Water"
+  },
+  {
+    "id": "brilduiker",
+    "dutchName": "Brilduiker",
+    "scientificName": "Bucephala clangula",
+    "category": "Water"
+  },
+  {
+    "id": "ijslandse-brilduiker",
+    "dutchName": "IJslandse brilduiker",
+    "scientificName": "Bucephala islandica",
+    "category": "Water"
+  },
+  {
+    "id": "nonnetje",
+    "dutchName": "Nonnetje",
+    "scientificName": "Mergellus albellus",
+    "category": "Water"
+  },
+  {
+    "id": "middelste-zaagbek",
+    "dutchName": "Middelste zaagbek",
+    "scientificName": "Mergus serrator",
+    "category": "Water"
+  },
+  {
+    "id": "grote-zaagbek",
+    "dutchName": "Grote zaagbek",
+    "scientificName": "Mergus merganser",
+    "category": "Water"
+  },
+  {
+    "id": "witkopeend",
+    "dutchName": "Witkopeend",
+    "scientificName": "Oxyura leucocephala",
+    "category": "Water"
+  },
+  {
+    "id": "rosse-stekelstaart",
+    "dutchName": "Rosse stekelstaart",
+    "scientificName": "Oxyura jamaicensis",
+    "category": "Water"
+  },
+  {
+    "id": "hazelhoen",
+    "dutchName": "Hazelhoen",
+    "scientificName": "Tetrastes bonasia",
+    "category": "Bos"
+  },
+  {
+    "id": "moerassneeuwhoen",
+    "dutchName": "Moerassneeuwhoen",
+    "scientificName": "Lagopus lagopus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "alpensneeuwhoen",
+    "dutchName": "Alpensneeuwhoen",
+    "scientificName": "Lagopus muta",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "korhoen",
+    "dutchName": "Korhoen",
+    "scientificName": "Lyrurus tetrix",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "auerhoen",
+    "dutchName": "Auerhoen",
+    "scientificName": "Tetrao urogallus",
+    "category": "Bos"
+  },
+  {
+    "id": "europese-steenpatrijs",
+    "dutchName": "Europese steenpatrijs",
+    "scientificName": "Alectoris graeca",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "rode-patrijs",
+    "dutchName": "Rode patrijs",
+    "scientificName": "Alectoris rufa",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "barbarijse-patrijs",
+    "dutchName": "Barbarijse patrijs",
+    "scientificName": "Alectoris barbara",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "aziatische-steenpatrijs",
+    "dutchName": "Aziatische steenpatrijs",
+    "scientificName": "Alectoris chukar",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwarte-frankolijn",
+    "dutchName": "Zwarte frankolijn",
+    "scientificName": "Francolinus francolinus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "patrijs",
+    "dutchName": "Patrijs",
+    "scientificName": "Perdix perdix",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kwartel",
+    "dutchName": "Kwartel",
+    "scientificName": "Coturnix coturnix",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "fazant",
+    "dutchName": "Fazant",
+    "scientificName": "Phasianus colchicus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "nachtzwaluw",
+    "dutchName": "Nachtzwaluw",
+    "scientificName": "Caprimulgus europaeus",
+    "category": "Bos"
+  },
+  {
+    "id": "moorse-nachtzwaluw",
+    "dutchName": "Moorse nachtzwaluw",
+    "scientificName": "Caprimulgus ruficollis",
+    "category": "Bos"
+  },
+  {
+    "id": "alpengierzwaluw",
+    "dutchName": "Alpengierzwaluw",
+    "scientificName": "Tachymarptis melba",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "gierzwaluw",
+    "dutchName": "Gierzwaluw",
+    "scientificName": "Apus apus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "vale-gierzwaluw",
+    "dutchName": "Vale gierzwaluw",
+    "scientificName": "Apus pallidus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kaffergierzwaluw",
+    "dutchName": "Kaffergierzwaluw",
+    "scientificName": "Apus caffer",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "huisgierzwaluw",
+    "dutchName": "Huisgierzwaluw",
+    "scientificName": "Apus affinis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grote-trap",
+    "dutchName": "Grote trap",
+    "scientificName": "Otis tarda",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-trap",
+    "dutchName": "Kleine trap",
+    "scientificName": "Tetrax tetrax",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kuifkoekoek",
+    "dutchName": "Kuifkoekoek",
+    "scientificName": "Clamator glandarius",
+    "category": "Bos"
+  },
+  {
+    "id": "koekoek",
+    "dutchName": "Koekoek",
+    "scientificName": "Cuculus canorus",
+    "category": "Bos"
+  },
+  {
+    "id": "zwartbuikzandhoen",
+    "dutchName": "Zwartbuikzandhoen",
+    "scientificName": "Pterocles orientalis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "witbuikzandhoen",
+    "dutchName": "Witbuikzandhoen",
+    "scientificName": "Pterocles alchata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "rotsduif",
+    "dutchName": "Rotsduif",
+    "scientificName": "Columba livia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "holenduif",
+    "dutchName": "Holenduif",
+    "scientificName": "Columba oenas",
+    "category": "Bos"
+  },
+  {
+    "id": "houtduif",
+    "dutchName": "Houtduif",
+    "scientificName": "Columba palumbus",
+    "category": "Tuin"
+  },
+  {
+    "id": "turkse-tortel",
+    "dutchName": "Turkse tortel",
+    "scientificName": "Streptopelia decaocto",
+    "category": "Tuin"
+  },
+  {
+    "id": "zomertortel",
+    "dutchName": "Zomertortel",
+    "scientificName": "Streptopelia turtur",
+    "category": "Bos"
+  },
+  {
+    "id": "palmtortel",
+    "dutchName": "Palmtortel",
+    "scientificName": "Spilopelia senegalensis",
+    "category": "Tuin"
+  },
+  {
+    "id": "waterral",
+    "dutchName": "Waterral",
+    "scientificName": "Rallus aquaticus",
+    "category": "Water"
+  },
+  {
+    "id": "kwartelkoning",
+    "dutchName": "Kwartelkoning",
+    "scientificName": "Crex crex",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "porseleinhoen",
+    "dutchName": "Porseleinhoen",
+    "scientificName": "Porzana porzana",
+    "category": "Water"
+  },
+  {
+    "id": "klein-waterhoen",
+    "dutchName": "Klein waterhoen",
+    "scientificName": "Zapornia parva",
+    "category": "Water"
+  },
+  {
+    "id": "kleinst-waterhoen",
+    "dutchName": "Kleinst waterhoen",
+    "scientificName": "Zapornia pusilla",
+    "category": "Water"
+  },
+  {
+    "id": "waterhoen",
+    "dutchName": "Waterhoen",
+    "scientificName": "Gallinula chloropus",
+    "category": "Water"
+  },
+  {
+    "id": "meerkoet",
+    "dutchName": "Meerkoet",
+    "scientificName": "Fulica atra",
+    "category": "Water"
+  },
+  {
+    "id": "knobbelmeerkoet",
+    "dutchName": "Knobbelmeerkoet",
+    "scientificName": "Fulica cristata",
+    "category": "Water"
+  },
+  {
+    "id": "purperkoet",
+    "dutchName": "Purperkoet",
+    "scientificName": "Porphyrio porphyrio",
+    "category": "Water"
+  },
+  {
+    "id": "kraanvogel",
+    "dutchName": "Kraanvogel",
+    "scientificName": "Grus grus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "jufferkraanvogel",
+    "dutchName": "Jufferkraanvogel",
+    "scientificName": "Anthropoides virgo",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "dodaars",
+    "dutchName": "Dodaars",
+    "scientificName": "Tachybaptus ruficollis",
+    "category": "Water"
+  },
+  {
+    "id": "fuut",
+    "dutchName": "Fuut",
+    "scientificName": "Podiceps cristatus",
+    "category": "Water"
+  },
+  {
+    "id": "roodhalsfuut",
+    "dutchName": "Roodhalsfuut",
+    "scientificName": "Podiceps grisegena",
+    "category": "Water"
+  },
+  {
+    "id": "kuifduiker",
+    "dutchName": "Kuifduiker",
+    "scientificName": "Podiceps auritus",
+    "category": "Water"
+  },
+  {
+    "id": "geoorde-fuut",
+    "dutchName": "Geoorde fuut",
+    "scientificName": "Podiceps nigricollis",
+    "category": "Water"
+  },
+  {
+    "id": "flamingo",
+    "dutchName": "Flamingo",
+    "scientificName": "Phoenicopterus roseus",
+    "category": "Water"
+  },
+  {
+    "id": "griel",
+    "dutchName": "Griel",
+    "scientificName": "Burhinus oedicnemus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "steltkluut",
+    "dutchName": "Steltkluut",
+    "scientificName": "Himantopus himantopus",
+    "category": "Water"
+  },
+  {
+    "id": "kluut",
+    "dutchName": "Kluut",
+    "scientificName": "Recurvirostra avosetta",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "scholekster",
+    "dutchName": "Scholekster",
+    "scientificName": "Haematopus ostralegus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-plevier",
+    "dutchName": "Kleine plevier",
+    "scientificName": "Charadrius dubius",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bontbekplevier",
+    "dutchName": "Bontbekplevier",
+    "scientificName": "Charadrius hiaticula",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "strandplevier",
+    "dutchName": "Strandplevier",
+    "scientificName": "Charadrius alexandrinus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "morinelplevier",
+    "dutchName": "Morinelplevier",
+    "scientificName": "Eudromias morinellus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "goudplevier",
+    "dutchName": "Goudplevier",
+    "scientificName": "Pluvialis apricaria",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zilverplevier",
+    "dutchName": "Zilverplevier",
+    "scientificName": "Pluvialis squatarola",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kievit",
+    "dutchName": "Kievit",
+    "scientificName": "Vanellus vanellus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "sporenkievit",
+    "dutchName": "Sporenkievit",
+    "scientificName": "Vanellus spinosus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kanoet",
+    "dutchName": "Kanoet",
+    "scientificName": "Calidris canutus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "drieteenstrandloper",
+    "dutchName": "Drieteenstrandloper",
+    "scientificName": "Calidris alba",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-strandloper",
+    "dutchName": "Kleine strandloper",
+    "scientificName": "Calidris minuta",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "temmincks-strandloper",
+    "dutchName": "Temmincks strandloper",
+    "scientificName": "Calidris temminckii",
+    "category": "Water"
+  },
+  {
+    "id": "krombekstrandloper",
+    "dutchName": "Krombekstrandloper",
+    "scientificName": "Calidris ferruginea",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "paarse-strandloper",
+    "dutchName": "Paarse strandloper",
+    "scientificName": "Calidris maritima",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bonte-strandloper",
+    "dutchName": "Bonte strandloper",
+    "scientificName": "Calidris alpina",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "breedbekstrandloper",
+    "dutchName": "Breedbekstrandloper",
+    "scientificName": "Calidris falcinellus",
+    "category": "Water"
+  },
+  {
+    "id": "kemphaan",
+    "dutchName": "Kemphaan",
+    "scientificName": "Calidris pugnax",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bokje",
+    "dutchName": "Bokje",
+    "scientificName": "Lymnocryptes minimus",
+    "category": "Water"
+  },
+  {
+    "id": "watersnip",
+    "dutchName": "Watersnip",
+    "scientificName": "Gallinago gallinago",
+    "category": "Water"
+  },
+  {
+    "id": "poelsnip",
+    "dutchName": "Poelsnip",
+    "scientificName": "Gallinago media",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "houtsnip",
+    "dutchName": "Houtsnip",
+    "scientificName": "Scolopax rusticola",
+    "category": "Bos"
+  },
+  {
+    "id": "rosse-franjepoot",
+    "dutchName": "Rosse franjepoot",
+    "scientificName": "Phalaropus fulicarius",
+    "category": "Water"
+  },
+  {
+    "id": "grauwe-franjepoot",
+    "dutchName": "Grauwe franjepoot",
+    "scientificName": "Phalaropus lobatus",
+    "category": "Water"
+  },
+  {
+    "id": "oeverloper",
+    "dutchName": "Oeverloper",
+    "scientificName": "Actitis hypoleucos",
+    "category": "Water"
+  },
+  {
+    "id": "witgat",
+    "dutchName": "Witgat",
+    "scientificName": "Tringa ochropus",
+    "category": "Water"
+  },
+  {
+    "id": "zwarte-ruiter",
+    "dutchName": "Zwarte ruiter",
+    "scientificName": "Tringa erythropus",
+    "category": "Water"
+  },
+  {
+    "id": "groenpootruiter",
+    "dutchName": "Groenpootruiter",
+    "scientificName": "Tringa nebularia",
+    "category": "Water"
+  },
+  {
+    "id": "poelruiter",
+    "dutchName": "Poelruiter",
+    "scientificName": "Tringa stagnatilis",
+    "category": "Water"
+  },
+  {
+    "id": "bosruiter",
+    "dutchName": "Bosruiter",
+    "scientificName": "Tringa glareola",
+    "category": "Water"
+  },
+  {
+    "id": "tureluur",
+    "dutchName": "Tureluur",
+    "scientificName": "Tringa totanus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grutto",
+    "dutchName": "Grutto",
+    "scientificName": "Limosa limosa",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "rosse-grutto",
+    "dutchName": "Rosse grutto",
+    "scientificName": "Limosa lapponica",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "regenwulp",
+    "dutchName": "Regenwulp",
+    "scientificName": "Numenius phaeopus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "wulp",
+    "dutchName": "Wulp",
+    "scientificName": "Numenius arquata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "steenloper",
+    "dutchName": "Steenloper",
+    "scientificName": "Arenaria interpres",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "vorkstaartplevier",
+    "dutchName": "Vorkstaartplevier",
+    "scientificName": "Glareola pratincola",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "steppevorkstaartplevier",
+    "dutchName": "Steppevorkstaartplevier",
+    "scientificName": "Glareola nordmanni",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "renvogel",
+    "dutchName": "Renvogel",
+    "scientificName": "Cursorius cursor",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grote-jager",
+    "dutchName": "Grote jager",
+    "scientificName": "Stercorarius skua",
+    "category": "Water"
+  },
+  {
+    "id": "middelste-jager",
+    "dutchName": "Middelste jager",
+    "scientificName": "Stercorarius pomarinus",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-jager",
+    "dutchName": "Kleine jager",
+    "scientificName": "Stercorarius parasiticus",
+    "category": "Water"
+  },
+  {
+    "id": "kleinste-jager",
+    "dutchName": "Kleinste jager",
+    "scientificName": "Stercorarius longicaudus",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-alk",
+    "dutchName": "Kleine alk",
+    "scientificName": "Alle alle",
+    "category": "Water"
+  },
+  {
+    "id": "zeekoet",
+    "dutchName": "Zeekoet",
+    "scientificName": "Uria aalge",
+    "category": "Water"
+  },
+  {
+    "id": "dikbekzeekoet",
+    "dutchName": "Dikbekzeekoet",
+    "scientificName": "Uria lomvia",
+    "category": "Water"
+  },
+  {
+    "id": "alk",
+    "dutchName": "Alk",
+    "scientificName": "Alca torda",
+    "category": "Water"
+  },
+  {
+    "id": "zwarte-zeekoet",
+    "dutchName": "Zwarte zeekoet",
+    "scientificName": "Cepphus grylle",
+    "category": "Water"
+  },
+  {
+    "id": "papegaaiduiker",
+    "dutchName": "Papegaaiduiker",
+    "scientificName": "Fratercula arctica",
+    "category": "Water"
+  },
+  {
+    "id": "drieteenmeeuw",
+    "dutchName": "Drieteenmeeuw",
+    "scientificName": "Rissa tridactyla",
+    "category": "Water"
+  },
+  {
+    "id": "ivoormeeuw",
+    "dutchName": "Ivoormeeuw",
+    "scientificName": "Pagophila eburnea",
+    "category": "Water"
+  },
+  {
+    "id": "dunbekmeeuw",
+    "dutchName": "Dunbekmeeuw",
+    "scientificName": "Chroicocephalus genei",
+    "category": "Water"
+  },
+  {
+    "id": "kokmeeuw",
+    "dutchName": "Kokmeeuw",
+    "scientificName": "Chroicocephalus ridibundus",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-burgemeester",
+    "dutchName": "Kleine burgemeester",
+    "scientificName": "Larus glaucoides",
+    "category": "Water"
+  },
+  {
+    "id": "grote-burgemeester",
+    "dutchName": "Grote burgemeester",
+    "scientificName": "Larus hyperboreus",
+    "category": "Water"
+  },
+  {
+    "id": "zwartkopmeeuw",
+    "dutchName": "Zwartkopmeeuw",
+    "scientificName": "Ichthyaetus melanocephalus",
+    "category": "Water"
+  },
+  {
+    "id": "reuzenzwartkopmeeuw",
+    "dutchName": "Reuzenzwartkopmeeuw",
+    "scientificName": "Ichthyaetus ichthyaetus",
+    "category": "Water"
+  },
+  {
+    "id": "audouins-meeuw",
+    "dutchName": "Audouins meeuw",
+    "scientificName": "Ichthyaetus audouinii",
+    "category": "Water"
+  },
+  {
+    "id": "dwergmeeuw",
+    "dutchName": "Dwergmeeuw",
+    "scientificName": "Hydrocoloeus minutus",
+    "category": "Water"
+  },
+  {
+    "id": "stormmeeuw",
+    "dutchName": "Stormmeeuw",
+    "scientificName": "Larus canus",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-mantelmeeuw",
+    "dutchName": "Kleine mantelmeeuw",
+    "scientificName": "Larus fuscus",
+    "category": "Water"
+  },
+  {
+    "id": "zilvermeeuw",
+    "dutchName": "Zilvermeeuw",
+    "scientificName": "Larus argentatus",
+    "category": "Water"
+  },
+  {
+    "id": "geelpootmeeuw",
+    "dutchName": "Geelpootmeeuw",
+    "scientificName": "Larus michahellis",
+    "category": "Water"
+  },
+  {
+    "id": "pontische-meeuw",
+    "dutchName": "Pontische meeuw",
+    "scientificName": "Larus cachinnans",
+    "category": "Water"
+  },
+  {
+    "id": "grote-mantelmeeuw",
+    "dutchName": "Grote mantelmeeuw",
+    "scientificName": "Larus marinus",
+    "category": "Water"
+  },
+  {
+    "id": "lachstern",
+    "dutchName": "Lachstern",
+    "scientificName": "Gelochelidon nilotica",
+    "category": "Water"
+  },
+  {
+    "id": "reuzenstern",
+    "dutchName": "Reuzenstern",
+    "scientificName": "Hydroprogne caspia",
+    "category": "Water"
+  },
+  {
+    "id": "grote-stern",
+    "dutchName": "Grote stern",
+    "scientificName": "Thalasseus sandvicensis",
+    "category": "Water"
+  },
+  {
+    "id": "dougalls-stern",
+    "dutchName": "Dougalls stern",
+    "scientificName": "Sterna dougallii",
+    "category": "Water"
+  },
+  {
+    "id": "visdief",
+    "dutchName": "Visdief",
+    "scientificName": "Sterna hirundo",
+    "category": "Water"
+  },
+  {
+    "id": "noordse-stern",
+    "dutchName": "Noordse stern",
+    "scientificName": "Sterna paradisaea",
+    "category": "Water"
+  },
+  {
+    "id": "dwergstern",
+    "dutchName": "Dwergstern",
+    "scientificName": "Sternula albifrons",
+    "category": "Water"
+  },
+  {
+    "id": "witwangstern",
+    "dutchName": "Witwangstern",
+    "scientificName": "Chlidonias hybrida",
+    "category": "Water"
+  },
+  {
+    "id": "zwarte-stern",
+    "dutchName": "Zwarte stern",
+    "scientificName": "Chlidonias niger",
+    "category": "Water"
+  },
+  {
+    "id": "witvleugelstern",
+    "dutchName": "Witvleugelstern",
+    "scientificName": "Chlidonias leucopterus",
+    "category": "Water"
+  },
+  {
+    "id": "roodkeelduiker",
+    "dutchName": "Roodkeelduiker",
+    "scientificName": "Gavia stellata",
+    "category": "Water"
+  },
+  {
+    "id": "parelduiker",
+    "dutchName": "Parelduiker",
+    "scientificName": "Gavia arctica",
+    "category": "Water"
+  },
+  {
+    "id": "ijsduiker",
+    "dutchName": "IJsduiker",
+    "scientificName": "Gavia immer",
+    "category": "Water"
+  },
+  {
+    "id": "geelsnavelduiker",
+    "dutchName": "Geelsnavelduiker",
+    "scientificName": "Gavia adamsii",
+    "category": "Water"
+  },
+  {
+    "id": "vaal-stormvogeltje",
+    "dutchName": "Vaal stormvogeltje",
+    "scientificName": "Hydrobates leucorhous",
+    "category": "Water"
+  },
+  {
+    "id": "stormvogeltje",
+    "dutchName": "Stormvogeltje",
+    "scientificName": "Hydrobates pelagicus",
+    "category": "Water"
+  },
+  {
+    "id": "noordse-stormvogel",
+    "dutchName": "Noordse stormvogel",
+    "scientificName": "Fulmarus glacialis",
+    "category": "Water"
+  },
+  {
+    "id": "kuhls-pijlstormvogel",
+    "dutchName": "Kuhls pijlstormvogel",
+    "scientificName": "Calonectris borealis",
+    "category": "Water"
+  },
+  {
+    "id": "scopoli-s-pijlstormvogel",
+    "dutchName": "Scopoli's pijlstormvogel",
+    "scientificName": "Calonectris diomedea",
+    "category": "Water"
+  },
+  {
+    "id": "grote-pijlstormvogel",
+    "dutchName": "Grote pijlstormvogel",
+    "scientificName": "Ardenna gravis",
+    "category": "Water"
+  },
+  {
+    "id": "grauwe-pijlstormvogel",
+    "dutchName": "Grauwe pijlstormvogel",
+    "scientificName": "Ardenna grisea",
+    "category": "Water"
+  },
+  {
+    "id": "noordse-pijlstormvogel",
+    "dutchName": "Noordse pijlstormvogel",
+    "scientificName": "Puffinus puffinus",
+    "category": "Water"
+  },
+  {
+    "id": "vale-pijlstormvogel",
+    "dutchName": "Vale pijlstormvogel",
+    "scientificName": "Puffinus mauretanicus",
+    "category": "Water"
+  },
+  {
+    "id": "yelkouanpijlstormvogel",
+    "dutchName": "Yelkouanpijlstormvogel",
+    "scientificName": "Puffinus yelkouan",
+    "category": "Water"
+  },
+  {
+    "id": "jan-van-gent",
+    "dutchName": "Jan-van-gent",
+    "scientificName": "Morus bassanus",
+    "category": "Water"
+  },
+  {
+    "id": "dwergaalscholver",
+    "dutchName": "Dwergaalscholver",
+    "scientificName": "Microcarbo pygmaeus",
+    "category": "Water"
+  },
+  {
+    "id": "aalscholver",
+    "dutchName": "Aalscholver",
+    "scientificName": "Phalacrocorax carbo",
+    "category": "Water"
+  },
+  {
+    "id": "kuifaalscholver",
+    "dutchName": "Kuifaalscholver",
+    "scientificName": "Gulosus aristotelis",
+    "category": "Water"
+  },
+  {
+    "id": "roze-pelikaan",
+    "dutchName": "Roze pelikaan",
+    "scientificName": "Pelecanus onocrotalus",
+    "category": "Water"
+  },
+  {
+    "id": "kroeskoppelikaan",
+    "dutchName": "Kroeskoppelikaan",
+    "scientificName": "Pelecanus crispus",
+    "category": "Water"
+  },
+  {
+    "id": "roerdomp",
+    "dutchName": "Roerdomp",
+    "scientificName": "Botaurus stellaris",
+    "category": "Water"
+  },
+  {
+    "id": "woudaap",
+    "dutchName": "Woudaap",
+    "scientificName": "Ixobrychus minutus",
+    "category": "Water"
+  },
+  {
+    "id": "kwak",
+    "dutchName": "Kwak",
+    "scientificName": "Nycticorax nycticorax",
+    "category": "Water"
+  },
+  {
+    "id": "ralreiger",
+    "dutchName": "Ralreiger",
+    "scientificName": "Ardeola ralloides",
+    "category": "Water"
+  },
+  {
+    "id": "koereiger",
+    "dutchName": "Koereiger",
+    "scientificName": "Bubulcus ibis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "blauwe-reiger",
+    "dutchName": "Blauwe reiger",
+    "scientificName": "Ardea cinerea",
+    "category": "Water"
+  },
+  {
+    "id": "purperreiger",
+    "dutchName": "Purperreiger",
+    "scientificName": "Ardea purpurea",
+    "category": "Water"
+  },
+  {
+    "id": "grote-zilverreiger",
+    "dutchName": "Grote zilverreiger",
+    "scientificName": "Ardea alba",
+    "category": "Water"
+  },
+  {
+    "id": "kleine-zilverreiger",
+    "dutchName": "Kleine zilverreiger",
+    "scientificName": "Egretta garzetta",
+    "category": "Water"
+  },
+  {
+    "id": "zwarte-ooievaar",
+    "dutchName": "Zwarte ooievaar",
+    "scientificName": "Ciconia nigra",
+    "category": "Bos"
+  },
+  {
+    "id": "ooievaar",
+    "dutchName": "Ooievaar",
+    "scientificName": "Ciconia ciconia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwarte-ibis",
+    "dutchName": "Zwarte ibis",
+    "scientificName": "Plegadis falcinellus",
+    "category": "Water"
+  },
+  {
+    "id": "lepelaar",
+    "dutchName": "Lepelaar",
+    "scientificName": "Platalea leucorodia",
+    "category": "Water"
+  },
+  {
+    "id": "visarend",
+    "dutchName": "Visarend",
+    "scientificName": "Pandion haliaetus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "grijze-wouw",
+    "dutchName": "Grijze wouw",
+    "scientificName": "Elanus caeruleus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "lammergier",
+    "dutchName": "Lammergier",
+    "scientificName": "Gypaetus barbatus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "aasgier",
+    "dutchName": "Aasgier",
+    "scientificName": "Neophron percnopterus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "monniksgier",
+    "dutchName": "Monniksgier",
+    "scientificName": "Aegypius monachus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "vale-gier",
+    "dutchName": "Vale gier",
+    "scientificName": "Gyps fulvus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "wespendief",
+    "dutchName": "Wespendief",
+    "scientificName": "Pernis apivorus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "slangenarend",
+    "dutchName": "Slangenarend",
+    "scientificName": "Circaetus gallicus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "schreeuwarend",
+    "dutchName": "Schreeuwarend",
+    "scientificName": "Clanga pomarina",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "bastaardarend",
+    "dutchName": "Bastaardarend",
+    "scientificName": "Clanga clanga",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "dwergarend",
+    "dutchName": "Dwergarend",
+    "scientificName": "Hieraaetus pennatus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "steppearend",
+    "dutchName": "Steppearend",
+    "scientificName": "Aquila nipalensis",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "keizerarend",
+    "dutchName": "Keizerarend",
+    "scientificName": "Aquila heliaca",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "spaanse-keizerarend",
+    "dutchName": "Spaanse keizerarend",
+    "scientificName": "Aquila adalberti",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "steenarend",
+    "dutchName": "Steenarend",
+    "scientificName": "Aquila chrysaetos",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "havikarend",
+    "dutchName": "Havikarend",
+    "scientificName": "Aquila fasciata",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "sperwer",
+    "dutchName": "Sperwer",
+    "scientificName": "Accipiter nisus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "balkansperwer",
+    "dutchName": "Balkansperwer",
+    "scientificName": "Accipiter brevipes",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "havik",
+    "dutchName": "Havik",
+    "scientificName": "Accipiter gentilis",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "bruine-kiekendief",
+    "dutchName": "Bruine kiekendief",
+    "scientificName": "Circus aeruginosus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "blauwe-kiekendief",
+    "dutchName": "Blauwe kiekendief",
+    "scientificName": "Circus cyaneus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "steppekiekendief",
+    "dutchName": "Steppekiekendief",
+    "scientificName": "Circus macrourus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "grauwe-kiekendief",
+    "dutchName": "Grauwe kiekendief",
+    "scientificName": "Circus pygargus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "rode-wouw",
+    "dutchName": "Rode wouw",
+    "scientificName": "Milvus milvus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "zwarte-wouw",
+    "dutchName": "Zwarte wouw",
+    "scientificName": "Milvus migrans",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "zeearend",
+    "dutchName": "Zeearend",
+    "scientificName": "Haliaeetus albicilla",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "ruigpootbuizerd",
+    "dutchName": "Ruigpootbuizerd",
+    "scientificName": "Buteo lagopus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "buizerd",
+    "dutchName": "Buizerd",
+    "scientificName": "Buteo buteo",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "arendbuizerd",
+    "dutchName": "Arendbuizerd",
+    "scientificName": "Buteo rufinus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "kleine-torenvalk",
+    "dutchName": "Kleine torenvalk",
+    "scientificName": "Falco naumanni",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "torenvalk",
+    "dutchName": "Torenvalk",
+    "scientificName": "Falco tinnunculus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "roodpootvalk",
+    "dutchName": "Roodpootvalk",
+    "scientificName": "Falco vespertinus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "eleonora-s-valk",
+    "dutchName": "Eleonora's valk",
+    "scientificName": "Falco eleonorae",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "smelleken",
+    "dutchName": "Smelleken",
+    "scientificName": "Falco columbarius",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "boomvalk",
+    "dutchName": "Boomvalk",
+    "scientificName": "Falco subbuteo",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "lannervalk",
+    "dutchName": "Lannervalk",
+    "scientificName": "Falco biarmicus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "sakervalk",
+    "dutchName": "Sakervalk",
+    "scientificName": "Falco cherrug",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "giervalk",
+    "dutchName": "Giervalk",
+    "scientificName": "Falco rusticolus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "slechtvalk",
+    "dutchName": "Slechtvalk",
+    "scientificName": "Falco peregrinus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "kerkuil",
+    "dutchName": "Kerkuil",
+    "scientificName": "Tyto alba",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "dwergooruil",
+    "dutchName": "Dwergooruil",
+    "scientificName": "Otus scops",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "oehoe",
+    "dutchName": "Oehoe",
+    "scientificName": "Bubo bubo",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "sneeuwuil",
+    "dutchName": "Sneeuwuil",
+    "scientificName": "Bubo scandiacus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "sperweruil",
+    "dutchName": "Sperweruil",
+    "scientificName": "Surnia ulula",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "dwerguil",
+    "dutchName": "Dwerguil",
+    "scientificName": "Glaucidium passerinum",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "steenuil",
+    "dutchName": "Steenuil",
+    "scientificName": "Athene noctua",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "bosuil",
+    "dutchName": "Bosuil",
+    "scientificName": "Strix aluco",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "oeraluil",
+    "dutchName": "Oeraluil",
+    "scientificName": "Strix uralensis",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "laplanduil",
+    "dutchName": "Laplanduil",
+    "scientificName": "Strix nebulosa",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "ransuil",
+    "dutchName": "Ransuil",
+    "scientificName": "Asio otus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "velduil",
+    "dutchName": "Velduil",
+    "scientificName": "Asio flammeus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "ruigpootuil",
+    "dutchName": "Ruigpootuil",
+    "scientificName": "Aegolius funereus",
+    "category": "Roofvogel"
+  },
+  {
+    "id": "hop",
+    "dutchName": "Hop",
+    "scientificName": "Upupa epops",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "ijsvogel",
+    "dutchName": "IJsvogel",
+    "scientificName": "Alcedo atthis",
+    "category": "Water"
+  },
+  {
+    "id": "bijeneter",
+    "dutchName": "Bijeneter",
+    "scientificName": "Merops apiaster",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "groene-bijeneter",
+    "dutchName": "Groene bijeneter",
+    "scientificName": "Merops persicus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "scharrelaar",
+    "dutchName": "Scharrelaar",
+    "scientificName": "Coracias garrulus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "draaihals",
+    "dutchName": "Draaihals",
+    "scientificName": "Jynx torquilla",
+    "category": "Bos"
+  },
+  {
+    "id": "grijskopspecht",
+    "dutchName": "Grijskopspecht",
+    "scientificName": "Picus canus",
+    "category": "Bos"
+  },
+  {
+    "id": "groene-specht",
+    "dutchName": "Groene specht",
+    "scientificName": "Picus viridis",
+    "category": "Bos"
+  },
+  {
+    "id": "zwarte-specht",
+    "dutchName": "Zwarte specht",
+    "scientificName": "Dryocopus martius",
+    "category": "Bos"
+  },
+  {
+    "id": "grote-bonte-specht",
+    "dutchName": "Grote bonte specht",
+    "scientificName": "Dendrocopos major",
+    "category": "Bos"
+  },
+  {
+    "id": "syrische-bonte-specht",
+    "dutchName": "Syrische bonte specht",
+    "scientificName": "Dendrocopos syriacus",
+    "category": "Bos"
+  },
+  {
+    "id": "witrugspecht",
+    "dutchName": "Witrugspecht",
+    "scientificName": "Dendrocopos leucotos",
+    "category": "Bos"
+  },
+  {
+    "id": "middelste-bonte-specht",
+    "dutchName": "Middelste bonte specht",
+    "scientificName": "Dendrocoptes medius",
+    "category": "Bos"
+  },
+  {
+    "id": "kleine-bonte-specht",
+    "dutchName": "Kleine bonte specht",
+    "scientificName": "Dryobates minor",
+    "category": "Bos"
+  },
+  {
+    "id": "drieteenspecht",
+    "dutchName": "Drieteenspecht",
+    "scientificName": "Picoides tridactylus",
+    "category": "Bos"
+  },
+  {
+    "id": "halsbandparkiet",
+    "dutchName": "Halsbandparkiet",
+    "scientificName": "Psittacula krameri",
+    "category": "Tuin"
+  },
+  {
+    "id": "monniksparkiet",
+    "dutchName": "Monniksparkiet",
+    "scientificName": "Myiopsitta monachus",
+    "category": "Tuin"
+  },
+  {
+    "id": "grauwe-klauwier",
+    "dutchName": "Grauwe klauwier",
+    "scientificName": "Lanius collurio",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-klauwier",
+    "dutchName": "Kleine klauwier",
+    "scientificName": "Lanius minor",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "klapekster",
+    "dutchName": "Klapekster",
+    "scientificName": "Lanius excubitor",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zuidelijke-klapekster",
+    "dutchName": "Zuidelijke klapekster",
+    "scientificName": "Lanius meridionalis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodkopklauwier",
+    "dutchName": "Roodkopklauwier",
+    "scientificName": "Lanius senator",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "maskerklauwier",
+    "dutchName": "Maskerklauwier",
+    "scientificName": "Lanius nubicus",
+    "category": "Bos"
+  },
+  {
+    "id": "wielewaal",
+    "dutchName": "Wielewaal",
+    "scientificName": "Oriolus oriolus",
+    "category": "Bos"
+  },
+  {
+    "id": "vlaamse-gaai",
+    "dutchName": "Vlaamse gaai",
+    "scientificName": "Garrulus glandarius",
+    "category": "Bos"
+  },
+  {
+    "id": "taigagaai",
+    "dutchName": "Taigagaai",
+    "scientificName": "Perisoreus infaustus",
+    "category": "Bos"
+  },
+  {
+    "id": "blauwe-ekster",
+    "dutchName": "Blauwe ekster",
+    "scientificName": "Cyanopica cooki",
+    "category": "Bos"
+  },
+  {
+    "id": "ekster",
+    "dutchName": "Ekster",
+    "scientificName": "Pica pica",
+    "category": "Tuin"
+  },
+  {
+    "id": "notenkraker",
+    "dutchName": "Notenkraker",
+    "scientificName": "Nucifraga caryocatactes",
+    "category": "Bos"
+  },
+  {
+    "id": "alpenkraai",
+    "dutchName": "Alpenkraai",
+    "scientificName": "Pyrrhocorax pyrrhocorax",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "alpenkauw",
+    "dutchName": "Alpenkauw",
+    "scientificName": "Pyrrhocorax graculus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kauw",
+    "dutchName": "Kauw",
+    "scientificName": "Coloeus monedula",
+    "category": "Tuin"
+  },
+  {
+    "id": "roek",
+    "dutchName": "Roek",
+    "scientificName": "Corvus frugilegus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwarte-kraai",
+    "dutchName": "Zwarte kraai",
+    "scientificName": "Corvus corone",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bonte-kraai",
+    "dutchName": "Bonte kraai",
+    "scientificName": "Corvus cornix",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "raaf",
+    "dutchName": "Raaf",
+    "scientificName": "Corvus corax",
+    "category": "Bos"
+  },
+  {
+    "id": "pestvogel",
+    "dutchName": "Pestvogel",
+    "scientificName": "Bombycilla garrulus",
+    "category": "Tuin"
+  },
+  {
+    "id": "zwarte-mees",
+    "dutchName": "Zwarte mees",
+    "scientificName": "Periparus ater",
+    "category": "Bos"
+  },
+  {
+    "id": "kuifmees",
+    "dutchName": "Kuifmees",
+    "scientificName": "Lophophanes cristatus",
+    "category": "Bos"
+  },
+  {
+    "id": "rouwmees",
+    "dutchName": "Rouwmees",
+    "scientificName": "Poecile lugubris",
+    "category": "Bos"
+  },
+  {
+    "id": "glanskop",
+    "dutchName": "Glanskop",
+    "scientificName": "Poecile palustris",
+    "category": "Bos"
+  },
+  {
+    "id": "matkop",
+    "dutchName": "Matkop",
+    "scientificName": "Poecile montanus",
+    "category": "Bos"
+  },
+  {
+    "id": "bruinkopmees",
+    "dutchName": "Bruinkopmees",
+    "scientificName": "Poecile cinctus",
+    "category": "Bos"
+  },
+  {
+    "id": "pimpelmees",
+    "dutchName": "Pimpelmees",
+    "scientificName": "Cyanistes caeruleus",
+    "category": "Tuin"
+  },
+  {
+    "id": "azuurmees",
+    "dutchName": "Azuurmees",
+    "scientificName": "Cyanistes cyanus",
+    "category": "Bos"
+  },
+  {
+    "id": "koolmees",
+    "dutchName": "Koolmees",
+    "scientificName": "Parus major",
+    "category": "Tuin"
+  },
+  {
+    "id": "staartmees",
+    "dutchName": "Staartmees",
+    "scientificName": "Aegithalos caudatus",
+    "category": "Tuin"
+  },
+  {
+    "id": "buidelmees",
+    "dutchName": "Buidelmees",
+    "scientificName": "Remiz pendulinus",
+    "category": "Water"
+  },
+  {
+    "id": "baardman",
+    "dutchName": "Baardman",
+    "scientificName": "Panurus biarmicus",
+    "category": "Water"
+  },
+  {
+    "id": "kuifleeuwerik",
+    "dutchName": "Kuifleeuwerik",
+    "scientificName": "Galerida cristata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "theklaleeuwerik",
+    "dutchName": "Theklaleeuwerik",
+    "scientificName": "Galerida theklae",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "boomleeuwerik",
+    "dutchName": "Boomleeuwerik",
+    "scientificName": "Lullula arborea",
+    "category": "Bos"
+  },
+  {
+    "id": "veldleeuwerik",
+    "dutchName": "Veldleeuwerik",
+    "scientificName": "Alauda arvensis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kortteenleeuwerik",
+    "dutchName": "Kortteenleeuwerik",
+    "scientificName": "Calandrella brachydactyla",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-kortteenleeuwerik",
+    "dutchName": "Kleine kortteenleeuwerik",
+    "scientificName": "Alaudala rufescens",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kalanderleeuwerik",
+    "dutchName": "Kalanderleeuwerik",
+    "scientificName": "Melanocorypha calandra",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bergkalanderleeuwerik",
+    "dutchName": "Bergkalanderleeuwerik",
+    "scientificName": "Melanocorypha bimaculata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "witvleugelleeuwerik",
+    "dutchName": "Witvleugelleeuwerik",
+    "scientificName": "Alauda leucoptera",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwarte-leeuwerik",
+    "dutchName": "Zwarte leeuwerik",
+    "scientificName": "Melanocorypha yeltoniensis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "strandleeuwerik",
+    "dutchName": "Strandleeuwerik",
+    "scientificName": "Eremophila alpestris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "oeverzwaluw",
+    "dutchName": "Oeverzwaluw",
+    "scientificName": "Riparia riparia",
+    "category": "Water"
+  },
+  {
+    "id": "rotszwaluw",
+    "dutchName": "Rotszwaluw",
+    "scientificName": "Ptyonoprogne rupestris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "boerenzwaluw",
+    "dutchName": "Boerenzwaluw",
+    "scientificName": "Hirundo rustica",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodstuitzwaluw",
+    "dutchName": "Roodstuitzwaluw",
+    "scientificName": "Cecropis daurica",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "huiszwaluw",
+    "dutchName": "Huiszwaluw",
+    "scientificName": "Delichon urbicum",
+    "category": "Tuin"
+  },
+  {
+    "id": "cetti-s-zanger",
+    "dutchName": "Cetti's zanger",
+    "scientificName": "Cettia cetti",
+    "category": "Water"
+  },
+  {
+    "id": "graszanger",
+    "dutchName": "Graszanger",
+    "scientificName": "Cisticola juncidis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bergfluiter",
+    "dutchName": "Bergfluiter",
+    "scientificName": "Phylloscopus bonelli",
+    "category": "Bos"
+  },
+  {
+    "id": "balkanbergfluiter",
+    "dutchName": "Balkanbergfluiter",
+    "scientificName": "Phylloscopus orientalis",
+    "category": "Bos"
+  },
+  {
+    "id": "fluiter",
+    "dutchName": "Fluiter",
+    "scientificName": "Phylloscopus sibilatrix",
+    "category": "Bos"
+  },
+  {
+    "id": "fitis",
+    "dutchName": "Fitis",
+    "scientificName": "Phylloscopus trochilus",
+    "category": "Bos"
+  },
+  {
+    "id": "tjiftjaf",
+    "dutchName": "Tjiftjaf",
+    "scientificName": "Phylloscopus collybita",
+    "category": "Tuin"
+  },
+  {
+    "id": "iberische-tjiftjaf",
+    "dutchName": "Iberische tjiftjaf",
+    "scientificName": "Phylloscopus ibericus",
+    "category": "Bos"
+  },
+  {
+    "id": "grauwe-fitis",
+    "dutchName": "Grauwe fitis",
+    "scientificName": "Phylloscopus trochiloides",
+    "category": "Bos"
+  },
+  {
+    "id": "noordse-boszanger",
+    "dutchName": "Noordse boszanger",
+    "scientificName": "Phylloscopus borealis",
+    "category": "Bos"
+  },
+  {
+    "id": "bladkoning",
+    "dutchName": "Bladkoning",
+    "scientificName": "Phylloscopus inornatus",
+    "category": "Bos"
+  },
+  {
+    "id": "pallas-boszanger",
+    "dutchName": "Pallas' boszanger",
+    "scientificName": "Phylloscopus proregulus",
+    "category": "Bos"
+  },
+  {
+    "id": "bruine-boszanger",
+    "dutchName": "Bruine boszanger",
+    "scientificName": "Phylloscopus fuscatus",
+    "category": "Bos"
+  },
+  {
+    "id": "krekelzanger",
+    "dutchName": "Krekelzanger",
+    "scientificName": "Locustella fluviatilis",
+    "category": "Water"
+  },
+  {
+    "id": "snor",
+    "dutchName": "Snor",
+    "scientificName": "Locustella luscinioides",
+    "category": "Water"
+  },
+  {
+    "id": "sprinkhaanzanger",
+    "dutchName": "Sprinkhaanzanger",
+    "scientificName": "Locustella naevia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwartkoprietzanger",
+    "dutchName": "Zwartkoprietzanger",
+    "scientificName": "Acrocephalus melanopogon",
+    "category": "Water"
+  },
+  {
+    "id": "waterrietzanger",
+    "dutchName": "Waterrietzanger",
+    "scientificName": "Acrocephalus paludicola",
+    "category": "Water"
+  },
+  {
+    "id": "rietzanger",
+    "dutchName": "Rietzanger",
+    "scientificName": "Acrocephalus schoenobaenus",
+    "category": "Water"
+  },
+  {
+    "id": "veldrietzanger",
+    "dutchName": "Veldrietzanger",
+    "scientificName": "Acrocephalus agricola",
+    "category": "Water"
+  },
+  {
+    "id": "struikrietzanger",
+    "dutchName": "Struikrietzanger",
+    "scientificName": "Acrocephalus dumetorum",
+    "category": "Bos"
+  },
+  {
+    "id": "bosrietzanger",
+    "dutchName": "Bosrietzanger",
+    "scientificName": "Acrocephalus palustris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "kleine-karekiet",
+    "dutchName": "Kleine karekiet",
+    "scientificName": "Acrocephalus scirpaceus",
+    "category": "Water"
+  },
+  {
+    "id": "grote-karekiet",
+    "dutchName": "Grote karekiet",
+    "scientificName": "Acrocephalus arundinaceus",
+    "category": "Water"
+  },
+  {
+    "id": "orpheusspotvogel",
+    "dutchName": "Orpheusspotvogel",
+    "scientificName": "Hippolais polyglotta",
+    "category": "Bos"
+  },
+  {
+    "id": "spotvogel",
+    "dutchName": "Spotvogel",
+    "scientificName": "Hippolais icterina",
+    "category": "Tuin"
+  },
+  {
+    "id": "vale-spotvogel",
+    "dutchName": "Vale spotvogel",
+    "scientificName": "Iduna pallida",
+    "category": "Bos"
+  },
+  {
+    "id": "westelijke-vale-spotvogel",
+    "dutchName": "Westelijke vale spotvogel",
+    "scientificName": "Iduna opaca",
+    "category": "Bos"
+  },
+  {
+    "id": "kleine-spotvogel",
+    "dutchName": "Kleine spotvogel",
+    "scientificName": "Iduna caligata",
+    "category": "Bos"
+  },
+  {
+    "id": "griekse-spotvogel",
+    "dutchName": "Griekse spotvogel",
+    "scientificName": "Hippolais olivetorum",
+    "category": "Bos"
+  },
+  {
+    "id": "zwartkop",
+    "dutchName": "Zwartkop",
+    "scientificName": "Sylvia atricapilla",
+    "category": "Bos"
+  },
+  {
+    "id": "tuinfluiter",
+    "dutchName": "Tuinfluiter",
+    "scientificName": "Sylvia borin",
+    "category": "Bos"
+  },
+  {
+    "id": "sperwergrasmus",
+    "dutchName": "Sperwergrasmus",
+    "scientificName": "Curruca nisoria",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "braamsluiper",
+    "dutchName": "Braamsluiper",
+    "scientificName": "Curruca curruca",
+    "category": "Tuin"
+  },
+  {
+    "id": "westelijke-orpheusgrasmus",
+    "dutchName": "Westelijke orpheusgrasmus",
+    "scientificName": "Curruca hortensis",
+    "category": "Bos"
+  },
+  {
+    "id": "oostelijke-orpheusgrasmus",
+    "dutchName": "Oostelijke orpheusgrasmus",
+    "scientificName": "Curruca crassirostris",
+    "category": "Bos"
+  },
+  {
+    "id": "grasmus",
+    "dutchName": "Grasmus",
+    "scientificName": "Curruca communis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "brilgrasmus",
+    "dutchName": "Brilgrasmus",
+    "scientificName": "Curruca conspicillata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "provencaalse-grasmus",
+    "dutchName": "Provençaalse grasmus",
+    "scientificName": "Curruca undata",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "marmora-s-grasmus",
+    "dutchName": "Marmora's grasmus",
+    "scientificName": "Curruca sarda",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "balearische-grasmus",
+    "dutchName": "Balearische grasmus",
+    "scientificName": "Curruca balearica",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "baardgrasmus",
+    "dutchName": "Baardgrasmus",
+    "scientificName": "Curruca cantillans",
+    "category": "Bos"
+  },
+  {
+    "id": "westelijke-baardgrasmus",
+    "dutchName": "Westelijke baardgrasmus",
+    "scientificName": "Curruca iberiae",
+    "category": "Bos"
+  },
+  {
+    "id": "moltoni-s-baardgrasmus",
+    "dutchName": "Moltoni's baardgrasmus",
+    "scientificName": "Curruca subalpina",
+    "category": "Bos"
+  },
+  {
+    "id": "kleine-zwartkop",
+    "dutchName": "Kleine zwartkop",
+    "scientificName": "Curruca melanocephala",
+    "category": "Tuin"
+  },
+  {
+    "id": "ruppells-grasmus",
+    "dutchName": "Rüppells grasmus",
+    "scientificName": "Curruca ruppeli",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "cyprusgrasmus",
+    "dutchName": "Cyprusgrasmus",
+    "scientificName": "Curruca melanothorax",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "vuurgoudhaan",
+    "dutchName": "Vuurgoudhaan",
+    "scientificName": "Regulus ignicapilla",
+    "category": "Bos"
+  },
+  {
+    "id": "goudhaan",
+    "dutchName": "Goudhaan",
+    "scientificName": "Regulus regulus",
+    "category": "Bos"
+  },
+  {
+    "id": "winterkoning",
+    "dutchName": "Winterkoning",
+    "scientificName": "Troglodytes troglodytes",
+    "category": "Tuin"
+  },
+  {
+    "id": "boomklever",
+    "dutchName": "Boomklever",
+    "scientificName": "Sitta europaea",
+    "category": "Bos"
+  },
+  {
+    "id": "rotsklever",
+    "dutchName": "Rotsklever",
+    "scientificName": "Sitta neumayer",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "corsicaanse-boomklever",
+    "dutchName": "Corsicaanse boomklever",
+    "scientificName": "Sitta whiteheadi",
+    "category": "Bos"
+  },
+  {
+    "id": "turkse-boomklever",
+    "dutchName": "Turkse boomklever",
+    "scientificName": "Sitta krueperi",
+    "category": "Bos"
+  },
+  {
+    "id": "taigaboomkruiper",
+    "dutchName": "Taigaboomkruiper",
+    "scientificName": "Certhia familiaris",
+    "category": "Bos"
+  },
+  {
+    "id": "boomkruiper",
+    "dutchName": "Boomkruiper",
+    "scientificName": "Certhia brachydactyla",
+    "category": "Bos"
+  },
+  {
+    "id": "rotskruiper",
+    "dutchName": "Rotskruiper",
+    "scientificName": "Tichodroma muraria",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "spreeuw",
+    "dutchName": "Spreeuw",
+    "scientificName": "Sturnus vulgaris",
+    "category": "Tuin"
+  },
+  {
+    "id": "zwarte-spreeuw",
+    "dutchName": "Zwarte spreeuw",
+    "scientificName": "Sturnus unicolor",
+    "category": "Tuin"
+  },
+  {
+    "id": "roze-spreeuw",
+    "dutchName": "Roze spreeuw",
+    "scientificName": "Pastor roseus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "waterspreeuw",
+    "dutchName": "Waterspreeuw",
+    "scientificName": "Cinclus cinclus",
+    "category": "Water"
+  },
+  {
+    "id": "beflijster",
+    "dutchName": "Beflijster",
+    "scientificName": "Turdus torquatus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "merel",
+    "dutchName": "Merel",
+    "scientificName": "Turdus merula",
+    "category": "Tuin"
+  },
+  {
+    "id": "kramsvogel",
+    "dutchName": "Kramsvogel",
+    "scientificName": "Turdus pilaris",
+    "category": "Bos"
+  },
+  {
+    "id": "zanglijster",
+    "dutchName": "Zanglijster",
+    "scientificName": "Turdus philomelos",
+    "category": "Bos"
+  },
+  {
+    "id": "koperwiek",
+    "dutchName": "Koperwiek",
+    "scientificName": "Turdus iliacus",
+    "category": "Bos"
+  },
+  {
+    "id": "grote-lijster",
+    "dutchName": "Grote lijster",
+    "scientificName": "Turdus viscivorus",
+    "category": "Bos"
+  },
+  {
+    "id": "grauwe-vliegenvanger",
+    "dutchName": "Grauwe vliegenvanger",
+    "scientificName": "Muscicapa striata",
+    "category": "Tuin"
+  },
+  {
+    "id": "rosse-waaierstaart",
+    "dutchName": "Rosse waaierstaart",
+    "scientificName": "Cercotrichas galactotes",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodborst",
+    "dutchName": "Roodborst",
+    "scientificName": "Erithacus rubecula",
+    "category": "Tuin"
+  },
+  {
+    "id": "blauwborst",
+    "dutchName": "Blauwborst",
+    "scientificName": "Luscinia svecica",
+    "category": "Water"
+  },
+  {
+    "id": "noordse-nachtegaal",
+    "dutchName": "Noordse nachtegaal",
+    "scientificName": "Luscinia luscinia",
+    "category": "Bos"
+  },
+  {
+    "id": "nachtegaal",
+    "dutchName": "Nachtegaal",
+    "scientificName": "Luscinia megarhynchos",
+    "category": "Bos"
+  },
+  {
+    "id": "blauwstaart",
+    "dutchName": "Blauwstaart",
+    "scientificName": "Tarsiger cyanurus",
+    "category": "Bos"
+  },
+  {
+    "id": "kleine-vliegenvanger",
+    "dutchName": "Kleine vliegenvanger",
+    "scientificName": "Ficedula parva",
+    "category": "Bos"
+  },
+  {
+    "id": "balkanvliegenvanger",
+    "dutchName": "Balkanvliegenvanger",
+    "scientificName": "Ficedula semitorquata",
+    "category": "Bos"
+  },
+  {
+    "id": "withalsvliegenvanger",
+    "dutchName": "Withalsvliegenvanger",
+    "scientificName": "Ficedula albicollis",
+    "category": "Bos"
+  },
+  {
+    "id": "bonte-vliegenvanger",
+    "dutchName": "Bonte vliegenvanger",
+    "scientificName": "Ficedula hypoleuca",
+    "category": "Bos"
+  },
+  {
+    "id": "zwarte-roodstaart",
+    "dutchName": "Zwarte roodstaart",
+    "scientificName": "Phoenicurus ochruros",
+    "category": "Tuin"
+  },
+  {
+    "id": "gekraagde-roodstaart",
+    "dutchName": "Gekraagde roodstaart",
+    "scientificName": "Phoenicurus phoenicurus",
+    "category": "Tuin"
+  },
+  {
+    "id": "rode-rotslijster",
+    "dutchName": "Rode rotslijster",
+    "scientificName": "Monticola saxatilis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "blauwe-rotslijster",
+    "dutchName": "Blauwe rotslijster",
+    "scientificName": "Monticola solitarius",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "paapje",
+    "dutchName": "Paapje",
+    "scientificName": "Saxicola rubetra",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodborsttapuit",
+    "dutchName": "Roodborsttapuit",
+    "scientificName": "Saxicola rubicola",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "aziatische-roodborsttapuit",
+    "dutchName": "Aziatische roodborsttapuit",
+    "scientificName": "Saxicola maurus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "tapuit",
+    "dutchName": "Tapuit",
+    "scientificName": "Oenanthe oenanthe",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "izabeltapuit",
+    "dutchName": "Izabeltapuit",
+    "scientificName": "Oenanthe isabellina",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "westelijke-blonde-tapuit",
+    "dutchName": "Westelijke blonde tapuit",
+    "scientificName": "Oenanthe hispanica",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "oostelijke-blonde-tapuit",
+    "dutchName": "Oostelijke blonde tapuit",
+    "scientificName": "Oenanthe melanoleuca",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bonte-tapuit",
+    "dutchName": "Bonte tapuit",
+    "scientificName": "Oenanthe pleschanka",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "zwarte-tapuit",
+    "dutchName": "Zwarte tapuit",
+    "scientificName": "Oenanthe leucura",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "huismus",
+    "dutchName": "Huismus",
+    "scientificName": "Passer domesticus",
+    "category": "Tuin"
+  },
+  {
+    "id": "italiaanse-mus",
+    "dutchName": "Italiaanse mus",
+    "scientificName": "Passer italiae",
+    "category": "Tuin"
+  },
+  {
+    "id": "spaanse-mus",
+    "dutchName": "Spaanse mus",
+    "scientificName": "Passer hispaniolensis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "ringmus",
+    "dutchName": "Ringmus",
+    "scientificName": "Passer montanus",
+    "category": "Tuin"
+  },
+  {
+    "id": "rotsmus",
+    "dutchName": "Rotsmus",
+    "scientificName": "Petronia petronia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "sneeuwvink",
+    "dutchName": "Sneeuwvink",
+    "scientificName": "Montifringilla nivalis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "heggenmus",
+    "dutchName": "Heggenmus",
+    "scientificName": "Prunella modularis",
+    "category": "Tuin"
+  },
+  {
+    "id": "alpenheggenmus",
+    "dutchName": "Alpenheggenmus",
+    "scientificName": "Prunella collaris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "gele-kwikstaart",
+    "dutchName": "Gele kwikstaart",
+    "scientificName": "Motacilla flava",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "citroenkwikstaart",
+    "dutchName": "Citroenkwikstaart",
+    "scientificName": "Motacilla citreola",
+    "category": "Water"
+  },
+  {
+    "id": "grote-gele-kwikstaart",
+    "dutchName": "Grote gele kwikstaart",
+    "scientificName": "Motacilla cinerea",
+    "category": "Water"
+  },
+  {
+    "id": "witte-kwikstaart",
+    "dutchName": "Witte kwikstaart",
+    "scientificName": "Motacilla alba",
+    "category": "Tuin"
+  },
+  {
+    "id": "grote-pieper",
+    "dutchName": "Grote pieper",
+    "scientificName": "Anthus richardi",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "duinpieper",
+    "dutchName": "Duinpieper",
+    "scientificName": "Anthus campestris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "boompieper",
+    "dutchName": "Boompieper",
+    "scientificName": "Anthus trivialis",
+    "category": "Bos"
+  },
+  {
+    "id": "graspieper",
+    "dutchName": "Graspieper",
+    "scientificName": "Anthus pratensis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodkeelpieper",
+    "dutchName": "Roodkeelpieper",
+    "scientificName": "Anthus cervinus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "waterpieper",
+    "dutchName": "Waterpieper",
+    "scientificName": "Anthus spinoletta",
+    "category": "Water"
+  },
+  {
+    "id": "oeverpieper",
+    "dutchName": "Oeverpieper",
+    "scientificName": "Anthus petrosus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "vink",
+    "dutchName": "Vink",
+    "scientificName": "Fringilla coelebs",
+    "category": "Tuin"
+  },
+  {
+    "id": "keep",
+    "dutchName": "Keep",
+    "scientificName": "Fringilla montifringilla",
+    "category": "Bos"
+  },
+  {
+    "id": "appelvink",
+    "dutchName": "Appelvink",
+    "scientificName": "Coccothraustes coccothraustes",
+    "category": "Bos"
+  },
+  {
+    "id": "haakbek",
+    "dutchName": "Haakbek",
+    "scientificName": "Pinicola enucleator",
+    "category": "Bos"
+  },
+  {
+    "id": "goudvink",
+    "dutchName": "Goudvink",
+    "scientificName": "Pyrrhula pyrrhula",
+    "category": "Bos"
+  },
+  {
+    "id": "woestijnvink",
+    "dutchName": "Woestijnvink",
+    "scientificName": "Bucanetes githagineus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "roodmus",
+    "dutchName": "Roodmus",
+    "scientificName": "Carpodacus erythrinus",
+    "category": "Bos"
+  },
+  {
+    "id": "groenling",
+    "dutchName": "Groenling",
+    "scientificName": "Chloris chloris",
+    "category": "Tuin"
+  },
+  {
+    "id": "kneu",
+    "dutchName": "Kneu",
+    "scientificName": "Linaria cannabina",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "frater",
+    "dutchName": "Frater",
+    "scientificName": "Linaria flavirostris",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "barmsijs",
+    "dutchName": "Barmsijs",
+    "scientificName": "Acanthis flammea",
+    "category": "Bos"
+  },
+  {
+    "id": "kleine-barmsijs",
+    "dutchName": "Kleine barmsijs",
+    "scientificName": "Acanthis cabaret",
+    "category": "Bos"
+  },
+  {
+    "id": "witstuitbarmsijs",
+    "dutchName": "Witstuitbarmsijs",
+    "scientificName": "Acanthis hornemanni",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grote-kruisbek",
+    "dutchName": "Grote kruisbek",
+    "scientificName": "Loxia pytyopsittacus",
+    "category": "Bos"
+  },
+  {
+    "id": "schotse-kruisbek",
+    "dutchName": "Schotse kruisbek",
+    "scientificName": "Loxia scotica",
+    "category": "Bos"
+  },
+  {
+    "id": "kruisbek",
+    "dutchName": "Kruisbek",
+    "scientificName": "Loxia curvirostra",
+    "category": "Bos"
+  },
+  {
+    "id": "witbandkruisbek",
+    "dutchName": "Witbandkruisbek",
+    "scientificName": "Loxia leucoptera",
+    "category": "Bos"
+  },
+  {
+    "id": "putter",
+    "dutchName": "Putter",
+    "scientificName": "Carduelis carduelis",
+    "category": "Tuin"
+  },
+  {
+    "id": "citroenkanarie",
+    "dutchName": "Citroenkanarie",
+    "scientificName": "Carduelis citrinella",
+    "category": "Bos"
+  },
+  {
+    "id": "corsicaanse-citroenkanarie",
+    "dutchName": "Corsicaanse citroenkanarie",
+    "scientificName": "Carduelis corsicana",
+    "category": "Bos"
+  },
+  {
+    "id": "europese-kanarie",
+    "dutchName": "Europese kanarie",
+    "scientificName": "Serinus serinus",
+    "category": "Tuin"
+  },
+  {
+    "id": "sijs",
+    "dutchName": "Sijs",
+    "scientificName": "Spinus spinus",
+    "category": "Bos"
+  },
+  {
+    "id": "ijsgors",
+    "dutchName": "IJsgors",
+    "scientificName": "Calcarius lapponicus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "sneeuwgors",
+    "dutchName": "Sneeuwgors",
+    "scientificName": "Plectrophenax nivalis",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grauwe-gors",
+    "dutchName": "Grauwe gors",
+    "scientificName": "Emberiza calandra",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "geelgors",
+    "dutchName": "Geelgors",
+    "scientificName": "Emberiza citrinella",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "witkopgors",
+    "dutchName": "Witkopgors",
+    "scientificName": "Emberiza leucocephalos",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "grijze-gors",
+    "dutchName": "Grijze gors",
+    "scientificName": "Emberiza cia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "cirlgors",
+    "dutchName": "Cirlgors",
+    "scientificName": "Emberiza cirlus",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "ortolaan",
+    "dutchName": "Ortolaan",
+    "scientificName": "Emberiza hortulana",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bruinkeelortolaan",
+    "dutchName": "Bruinkeelortolaan",
+    "scientificName": "Emberiza caesia",
+    "category": "Weide & Kust"
+  },
+  {
+    "id": "bosgors",
+    "dutchName": "Bosgors",
+    "scientificName": "Emberiza rustica",
+    "category": "Bos"
+  },
+  {
+    "id": "dwerggors",
+    "dutchName": "Dwerggors",
+    "scientificName": "Emberiza pusilla",
+    "category": "Bos"
+  },
+  {
+    "id": "wilgengors",
+    "dutchName": "Wilgengors",
+    "scientificName": "Emberiza aureola",
+    "category": "Water"
+  },
+  {
+    "id": "rietgors",
+    "dutchName": "Rietgors",
+    "scientificName": "Emberiza schoeniclus",
+    "category": "Water"
+  },
+  {
+    "id": "zwartkopgors",
+    "dutchName": "Zwartkopgors",
+    "scientificName": "Emberiza melanocephala",
+    "category": "Weide & Kust"
+  }
+]
