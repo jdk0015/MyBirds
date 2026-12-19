@@ -2820,6 +2820,12 @@
     "category": "Water"
   },
   {
+    "id": "parkgans",
+    "dutchName": "Parkgans",
+    "scientificName": "Anser anser domesticus",
+    "category": "Water"
+  },
+  {
     "id": "zwartkopgors",
     "dutchName": "Zwartkopgors",
     "scientificName": "Emberiza melanocephala",
