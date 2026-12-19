@@ -300,18 +300,6 @@
     if (q) {
       matched.sort((a, b) => {
         if (a.rank !== b.rank) return a.rank - b.rank;
-        if (isMyList) {
-          const ta = spottedMap[a.bird.id]?.spottedAt || '';
-          const tb = spottedMap[b.bird.id]?.spottedAt || '';
-          if (ta !== tb) return tb.localeCompare(ta);
-        }
-        return a.bird.dutchName.localeCompare(b.bird.dutchName, 'nl');
-      });
-    } else if (isMyList) {
-      matched.sort((a, b) => {
-        const ta = spottedMap[a.bird.id]?.spottedAt || '';
-        const tb = spottedMap[b.bird.id]?.spottedAt || '';
-        if (ta !== tb) return tb.localeCompare(ta);
         return a.bird.dutchName.localeCompare(b.bird.dutchName, 'nl');
       });
     } else {
