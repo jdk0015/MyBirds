@@ -110,7 +110,7 @@
         --vs-green: #34C759;
         --vs-green-rgb: 52, 199, 89;
         --vs-blue: #007AFF;
-        --vs-backdrop: rgba(0, 0, 0, 0.28);
+        --vs-backdrop: rgba(0, 0, 0, 0.18);
         --vs-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Helvetica Neue", sans-serif;
       }
       html.dark {
@@ -124,7 +124,7 @@
         --vs-green: #30D158;
         --vs-green-rgb: 48, 209, 88;
         --vs-blue: #0A84FF;
-        --vs-backdrop: rgba(0, 0, 0, 0.55);
+        --vs-backdrop: rgba(0, 0, 0, 0.45);
       }
 
       /* Thumbnails: soft settle-in once loaded */
@@ -195,12 +195,12 @@
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 71;
         margin: 0 auto; max-width: 560px; max-height: 90vh; max-height: 90dvh;
         overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
-        padding: 8px 20px calc(env(safe-area-inset-bottom, 0px) + 22px);
-        border-radius: 28px 28px 0 0; color: var(--vs-text);
+        padding: 6px 20px calc(env(safe-area-inset-bottom, 0px) + 18px);
+        border-radius: 26px 26px 0 0; color: var(--vs-text);
         background: var(--vs-sheet);
         -webkit-backdrop-filter: saturate(180%) blur(30px);
         backdrop-filter: saturate(180%) blur(30px);
-        box-shadow: 0 -0.5px 0 var(--vs-hair), 0 -16px 48px rgba(0,0,0,.14);
+        box-shadow: 0 -0.5px 0 var(--vs-hair), 0 -8px 30px rgba(0,0,0,.08);
         font-family: var(--vs-font);
         transform: translateY(100%);
         transition: transform .45s ${EASE_IOS};
@@ -209,31 +209,34 @@
       .vs-sheet.is-open { transform: translateY(0); }
       .vs-sheet.is-dragging { transition: none; }
       .vs-drag-zone { touch-action: none; padding-top: 2px; }
-      .vs-grabber { width: 36px; height: 5px; border-radius: 3px; background: var(--vs-grab); margin: 0 auto 12px; }
+      .vs-grabber { width: 36px; height: 5px; border-radius: 3px; background: var(--vs-grab); margin: 0 auto 14px; }
+      /* Photo: its own shape, never cropped, never larger than a modest band */
       .vs-hero {
-        position: relative; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 20px;
-        background: var(--vs-fill); color: var(--vs-sub);
+        position: relative; height: min(200px, 26vh);
         display: flex; align-items: center; justify-content: center;
       }
-      .vs-hero { max-height: 62vh; }
-      .vs-hero img { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-user-drag: none; user-select: none; }
-      /* The whole bird stays visible: the photo is fitted, never cropped */
-      .vs-hero .vs-hero-photo { object-fit: contain; z-index: 1; }
-      /* A soft, blurred copy of the same photo fills any space around it */
-      .vs-hero .vs-hero-fill {
-        object-fit: cover; transform: scale(1.25); filter: blur(28px) saturate(1.15);
-        opacity: 0; transition: opacity .4s ease;
+      .vs-hero-ph {
+        position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%);
+        width: min(100%, 266px); border-radius: 14px;
+        background: var(--vs-fill); color: var(--vs-sub);
+        display: flex; align-items: center; justify-content: center;
+        transition: opacity .3s ease;
       }
-      .vs-hero .vs-hero-fill.is-loaded { opacity: .55; }
-      html.dark .vs-hero .vs-hero-fill.is-loaded { opacity: .4; }
-      .vs-hero svg { width: 44px; height: 44px; opacity: .5; }
-      .vs-sheet-titlerow { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
-      .vs-sheet-title { flex: 1; min-width: 0; margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.022em; line-height: 1.15; }
+      .vs-hero-ph svg { width: 34px; height: 34px; opacity: .5; }
+      .vs-hero.has-photo .vs-hero-ph { opacity: 0; }
+      .vs-hero img {
+        position: relative; display: block; width: auto; height: auto;
+        max-width: 100%; max-height: 100%; border-radius: 14px;
+        -webkit-user-drag: none; user-select: none;
+      }
+      .vs-hero img:not([src]) { display: none; }
+      .vs-sheet-titlerow { display: flex; align-items: center; gap: 12px; margin-top: 16px; }
+      .vs-sheet-title { flex: 1; min-width: 0; margin: 0; font-size: 21px; font-weight: 650; letter-spacing: -0.018em; line-height: 1.2; }
       .vs-sheet-titlerow + .vs-sheet-sci { margin-top: 2px; }
 
       /* Song button: play/pause with a thin ring that fills while it plays */
       .vs-song {
-        position: relative; flex-shrink: 0; width: 40px; height: 40px; padding: 0;
+        position: relative; flex-shrink: 0; width: 34px; height: 34px; padding: 0;
         border: 0; border-radius: 50%; cursor: pointer;
         display: flex; align-items: center; justify-content: center;
         background: var(--vs-fill); color: var(--vs-blue);
@@ -242,15 +245,14 @@
       }
       .vs-song[hidden] { display: none; }
       .vs-song:active { transform: scale(0.92); }
-      .vs-song-icon { width: 15px; height: 15px; }
+      .vs-song-icon { width: 13px; height: 13px; }
       .vs-song-ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); pointer-events: none; }
       .vs-song-ring circle { fill: none; stroke: var(--vs-blue); stroke-width: 2; stroke-linecap: round; opacity: 0; transition: opacity .2s ease; }
       .vs-song[data-state="playing"] .vs-song-ring circle,
       .vs-song[data-state="loading"] .vs-song-ring circle { opacity: 1; }
       .vs-song[data-state="loading"] .vs-song-ring { animation: vs-spin .9s linear infinite; }
       @keyframes vs-spin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
-      .vs-sheet-credit { display: block; margin-top: 6px; text-align: center; font-size: 12px; color: var(--vs-sub); text-decoration: none; }
-      .vs-sheet-credit[hidden] { display: none; }
+      
 
       /* Alphabet scrubber: only there while you scroll */
       .vs-scrubber {
@@ -278,26 +280,37 @@
         transition: opacity .15s ease, transform .2s ${EASE_IOS};
       }
       .vs-scrub-bubble.is-visible { opacity: 1; transform: scale(1); }
-      .vs-sheet-sci { margin: 0; font-size: 15px; font-style: italic; color: var(--vs-sub); }
-      .vs-sheet-meta { margin: 10px 0 0; font-size: 13px; color: var(--vs-sub); }
-      .vs-sheet-extract { margin: 14px 0 0; font-size: 15px; line-height: 1.55; color: var(--vs-text-2); }
+      .vs-sheet-sci { margin: 0; font-size: 14px; font-style: italic; color: var(--vs-sub); }
+      .vs-sheet-extract { margin: 12px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--vs-text-2); }
+      .vs-sheet-extract.is-clamped {
+        display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; cursor: pointer;
+      }
+      .vs-more {
+        margin: 2px 0 0; padding: 0; border: 0; background: none; cursor: pointer;
+        font: 500 14px/1.4 var(--vs-font); color: var(--vs-blue);
+        -webkit-tap-highlight-color: transparent;
+      }
+      .vs-more[hidden] { display: none; }
       .vs-skel { display: block; height: 11px; margin: 9px 0; border-radius: 6px; background: var(--vs-fill); animation: vs-pulse 1.3s ease-in-out infinite; }
       @keyframes vs-pulse { 50% { opacity: .45; } }
       .vs-primary {
-        margin-top: 22px; width: 100%; height: 52px; border: 0; border-radius: 16px;
-        display: flex; align-items: center; justify-content: center; gap: 8px;
-        font: 600 17px/1 var(--vs-font); cursor: pointer;
+        margin-top: 18px; width: 100%; height: 46px; border: 0; border-radius: 14px;
+        display: flex; align-items: center; justify-content: center; gap: 7px;
+        font: 600 16px/1 var(--vs-font); cursor: pointer;
         -webkit-tap-highlight-color: transparent;
         transition: background-color .25s ease, color .25s ease, transform .18s ${EASE_IOS};
-        background: var(--vs-green); color: #fff;
+        background: rgba(var(--vs-green-rgb), .13); color: var(--vs-green);
       }
-      .vs-primary[aria-pressed="true"] { background: rgba(var(--vs-green-rgb), .14); color: var(--vs-green); }
+      .vs-primary[aria-pressed="true"] { background: var(--vs-fill); color: var(--vs-text); }
+      .vs-primary[aria-pressed="true"] svg { color: var(--vs-green); }
       .vs-primary:active { transform: scale(0.98); }
-      .vs-primary svg { width: 18px; height: 18px; }
-      .vs-sheet-link { display: block; margin-top: 14px; text-align: center; font-size: 14px; color: var(--vs-blue); text-decoration: none; }
+      .vs-primary svg { width: 17px; height: 17px; }
+      .vs-sources { display: flex; justify-content: center; gap: 18px; margin-top: 12px; }
+      .vs-sources:not(:has(a:not([hidden]))) { display: none; }
+      .vs-sheet-link { font-size: 12px; color: var(--vs-sub); text-decoration: none; }
       .vs-sheet-link[hidden] { display: none; }
 
-      .vs-card-main:focus-visible, .vs-primary:focus-visible, .vs-toast button:focus-visible, .vs-sheet-link:focus-visible {
+      .vs-card-main:focus-visible, .vs-primary:focus-visible, .vs-more:focus-visible, .vs-song:focus-visible, .vs-toast button:focus-visible, .vs-sheet-link:focus-visible {
         outline: 2px solid var(--vs-blue); outline-offset: 3px; border-radius: 14px;
       }
 
@@ -1085,7 +1098,7 @@
     dragZone: null,
     hero: null,
     heroImg: null,
-    heroFill: null,
+    more: null,
     title: null,
     sci: null,
     meta: null,
@@ -1119,27 +1132,21 @@
     grabber.className = 'vs-grabber';
     sheet.hero = document.createElement('div');
     sheet.hero.className = 'vs-hero';
-    sheet.hero.appendChild(createFallbackBirdSvg(''));
-    sheet.heroFill = document.createElement('img');
-    sheet.heroFill.alt = '';
-    sheet.heroFill.setAttribute('aria-hidden', 'true');
-    sheet.heroFill.decoding = 'async';
-    sheet.heroFill.className = 'vs-hero-fill';
-    sheet.heroFill.draggable = false;
-    sheet.heroFill.addEventListener('load', () => sheet.heroFill.classList.add('is-loaded'));
-    sheet.heroFill.addEventListener('error', () => sheet.heroFill.classList.remove('is-loaded'));
-
+    const placeholder = document.createElement('div');
+    placeholder.className = 'vs-hero-ph';
+    placeholder.appendChild(createFallbackBirdSvg(''));
+    sheet.hero.appendChild(placeholder);
     sheet.heroImg = document.createElement('img');
     sheet.heroImg.alt = '';
     sheet.heroImg.decoding = 'async';
-    sheet.heroImg.className = 'vs-img vs-hero-photo';
+    sheet.heroImg.className = 'vs-img';
     sheet.heroImg.draggable = false;
     sheet.heroImg.addEventListener('load', () => {
       sheet.heroImg.classList.add('is-loaded');
-      fitHeroToPhoto();
+      sheet.hero.classList.add('has-photo');
     });
     sheet.heroImg.addEventListener('error', () => sheet.heroImg.classList.remove('is-loaded'));
-    sheet.hero.append(sheet.heroFill, sheet.heroImg);
+    sheet.hero.append(sheet.heroImg);
     sheet.dragZone.appendChild(grabber);
     sheet.dragZone.appendChild(sheet.hero);
 
@@ -1157,11 +1164,17 @@
     sheet.sci = document.createElement('p');
     sheet.sci.className = 'vs-sheet-sci';
 
-    sheet.meta = document.createElement('p');
-    sheet.meta.className = 'vs-sheet-meta';
 
     sheet.extract = document.createElement('div');
     sheet.extract.className = 'vs-sheet-extract';
+    sheet.extract.addEventListener('click', expandExtract);
+
+    sheet.more = document.createElement('button');
+    sheet.more.type = 'button';
+    sheet.more.className = 'vs-more';
+    sheet.more.textContent = 'Meer';
+    sheet.more.hidden = true;
+    sheet.more.addEventListener('click', expandExtract);
 
     sheet.primary = document.createElement('button');
     sheet.primary.type = 'button';
@@ -1175,20 +1188,21 @@
     sheet.link.className = 'vs-sheet-link';
     sheet.link.target = '_blank';
     sheet.link.rel = 'noopener';
-    sheet.link.textContent = 'Lees verder op Wikipedia';
+    sheet.link.textContent = 'Wikipedia';
     sheet.link.hidden = true;
 
     sheet.songCredit = document.createElement('a');
-    sheet.songCredit.className = 'vs-sheet-credit';
+    sheet.songCredit.className = 'vs-sheet-link';
     sheet.songCredit.target = '_blank';
     sheet.songCredit.rel = 'noopener';
-    sheet.songCredit.textContent = 'Geluidsopname via Wikimedia Commons';
+    sheet.songCredit.textContent = 'Geluid: Wikimedia Commons';
     sheet.songCredit.hidden = true;
 
-    sheet.el.append(
-      sheet.dragZone, titleRow, sheet.sci, sheet.meta, sheet.extract,
-      sheet.primary, sheet.link, sheet.songCredit
-    );
+    const sources = document.createElement('div');
+    sources.className = 'vs-sources';
+    sources.append(sheet.link, sheet.songCredit);
+
+    sheet.el.append(sheet.dragZone, titleRow, sheet.sci, sheet.extract, sheet.more, sheet.primary, sources);
     document.body.append(sheet.backdrop, sheet.el);
 
     setupSheetDrag();
@@ -1236,32 +1250,19 @@
     sheet.dragZone.addEventListener('pointercancel', endDrag);
   }
 
-  /**
-   * Give the photo frame the photo's own shape (between 4:5 portrait and 16:10 landscape),
-   * so portrait shots aren't squeezed into a landscape crop. Outside that range the photo
-   * is fitted and the blurred fill takes the remaining space.
-   */
-  function fitHeroToPhoto() {
-    const w = sheet.heroImg.naturalWidth;
-    const h = sheet.heroImg.naturalHeight;
-    if (!w || !h) return;
-    const ratio = Math.min(1.6, Math.max(0.8, w / h)).toFixed(3);
-    if (sheet.hero.dataset.ratio === ratio) return;
+  function expandExtract() {
+    sheet.extract.classList.remove('is-clamped');
+    sheet.more.hidden = true;
+  }
 
-    const before = sheet.hero.offsetHeight;
-    sheet.hero.dataset.ratio = ratio;
-    sheet.hero.style.aspectRatio = ratio;
-    const after = sheet.hero.offsetHeight;
-
-    if (
-      sheet.isOpen && before && after && Math.abs(before - after) > 1 &&
-      !prefersReducedMotion() && typeof sheet.hero.animate === 'function'
-    ) {
-      sheet.hero.animate([{ height: `${before}px` }, { height: `${after}px` }], {
-        duration: 360,
-        easing: EASE_IOS
-      });
-    }
+  /** Long descriptions start as three lines; "Meer" opens the rest. */
+  function clampExtract() {
+    sheet.extract.classList.add('is-clamped');
+    sheet.more.hidden = true;
+    requestAnimationFrame(() => {
+      if (sheet.extract.scrollHeight > sheet.extract.clientHeight + 1) sheet.more.hidden = false;
+      else sheet.extract.classList.remove('is-clamped');
+    });
   }
 
   function setSheetImage(url) {
@@ -1269,7 +1270,6 @@
     sheet.heroImg.classList.remove('is-loaded');
     sheet.heroImg.dataset.src = url;
     sheet.heroImg.src = url;
-    sheet.heroFill.src = url;
 
     // Quietly swap in a sharper version once it has loaded
     const sharp = sharperImageUrl(url, SHEET_IMAGE_WIDTH);
@@ -1281,17 +1281,13 @@
       if (sheet.token !== token) return;
       sheet.heroImg.dataset.src = sharp;
       sheet.heroImg.src = sharp;
-      sheet.heroFill.src = sharp;
     };
     pre.src = sharp;
   }
 
   function syncSheet() {
     if (!sheet.isOpen || !sheet.birdId) return;
-    const bird = birdById.get(sheet.birdId);
     const entry = spottedMap[sheet.birdId];
-
-    sheet.meta.textContent = bird.category || '';
 
     sheet.primary.setAttribute('aria-pressed', String(Boolean(entry)));
     sheet.primary.textContent = '';
@@ -1350,16 +1346,15 @@
     sheet.heroImg.classList.remove('is-loaded');
     sheet.heroImg.removeAttribute('src');
     delete sheet.heroImg.dataset.src;
-    sheet.heroFill.classList.remove('is-loaded');
-    sheet.heroFill.removeAttribute('src');
-    sheet.hero.style.aspectRatio = '';
-    delete sheet.hero.dataset.ratio;
+    sheet.hero.classList.remove('has-photo');
     sheet.link.hidden = true;
     stopSong();
     sheet.song.hidden = true;
     sheet.songCredit.hidden = true;
     hideScrubber(true);
     sheet.extract.textContent = '';
+    sheet.extract.classList.remove('is-clamped');
+    sheet.more.hidden = true;
     for (const w of ['100%', '94%', '62%']) {
       const bar = document.createElement('span');
       bar.className = 'vs-skel';
@@ -1385,6 +1380,7 @@
     fetchSheetSummary(bird).then((summary) => {
       if (sheet.token !== token) return;
       sheet.extract.textContent = summary ? summary.extract : '';
+      if (summary) clampExtract();
       if (summary && summary.pageUrl) {
         sheet.link.href = summary.pageUrl;
         sheet.link.hidden = false;
