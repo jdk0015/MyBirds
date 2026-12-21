@@ -280,6 +280,18 @@
         transition: opacity .15s ease, transform .2s ${EASE_IOS};
       }
       .vs-scrub-bubble.is-visible { opacity: 1; transform: scale(1); }
+
+      /* The little bird that flies to "Mijn lijst" */
+      .vs-flyer {
+        position: fixed; left: 0; top: 0; z-index: 95; width: 22px; height: 22px;
+        margin: -11px 0 0 -11px; pointer-events: none; color: var(--vs-green);
+        will-change: transform, opacity;
+      }
+      .vs-flyer svg {
+        display: block; width: 100%; height: 100%; transform-origin: 50% 58%;
+        animation: vs-flap .13s ease-in-out infinite alternate;
+      }
+      @keyframes vs-flap { to { transform: scaleY(0.3); } }
       .vs-sheet-sci { margin: 0; font-size: 14px; font-style: italic; color: var(--vs-sub); }
       .vs-sheet-extract { margin: 12px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--vs-text-2); }
       .vs-sheet-extract.is-clamped {
@@ -776,7 +788,8 @@
     saveJSON(SPOTTED_STORAGE_KEY, spottedMap);
   }
 
-  function toggleSpotted(birdId) {
+  /** @param {HTMLElement} [sourceEl] where the flight to "Mijn lijst" starts */
+  function toggleSpotted(birdId, sourceEl) {
     const bird = birdById.get(birdId);
     if (!bird) return;
     const previous = spottedMap[birdId] || null;
@@ -805,8 +818,14 @@
       else syncCardState(birdId, true, true);
 
       const count = getSpottedCount();
-      if (MILESTONES.has(count)) {
-        showToast(count === 1 ? 'Je eerste soort gespot' : `Je ${numberFormat.format(count)}e soort gespot`);
+      const celebrate = () => {
+        if (MILESTONES.has(count) && spottedMap[birdId]) {
+          showToast(count === 1 ? 'Je eerste soort gespot' : `Je ${numberFormat.format(count)}e soort gespot`);
+        }
+      };
+      if (!flyToMyList(sourceEl, celebrate)) {
+        bumpBadge();
+        celebrate();
       }
     }
 
@@ -838,6 +857,102 @@
       ],
       { duration: 600, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' }
     );
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Spot flight: a small bird flies from the checkmark to "Mijn lijst"   */
+  /* ------------------------------------------------------------------ */
+
+  const FLYER_PATH =
+    '<path fill="currentColor" stroke="none" d="M1.5 10.4c2.7-1.7 5.8-1.5 8.4.8L12 13.1l2-1.8c2.7-2.4 6-2.6 8.6-.9-3 .2-5.5 1.6-7.3 3.9l-2.3 2.3a1.4 1.4 0 0 1-2 0l-2.4-2.3C6.8 12 4.4 10.6 1.5 10.4Z" />';
+
+  let birdsInFlight = 0;
+
+  function centerOf(el) {
+    const r = el.getBoundingClientRect();
+    return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height };
+  }
+
+  function bumpBadge() {
+    if (prefersReducedMotion() || typeof myListBadgeEl.animate !== 'function') return;
+    myListBadgeEl.animate(
+      [{ transform: 'scale(1)' }, { transform: 'scale(1.45)' }, { transform: 'scale(0.92)' }, { transform: 'scale(1)' }],
+      { duration: 460, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)' }
+    );
+  }
+
+  /**
+   * Returns false when no flight happens (reduced motion, no visible tab bar),
+   * so the caller can update things right away instead.
+   */
+  function flyToMyList(sourceEl, onLand) {
+    if (!sourceEl || prefersReducedMotion() || typeof document.body.animate !== 'function') return false;
+
+    const badgeVisible = myListBadgeEl.offsetWidth > 0 && myListBadgeEl.offsetHeight > 0;
+    const targetEl = badgeVisible ? myListBadgeEl : tabMyListBtn;
+    const from = centerOf(sourceEl);
+    const to = centerOf(targetEl);
+    if (!from.w || !to.w) return false;
+
+    const flyer = document.createElement('div');
+    flyer.className = 'vs-flyer';
+    flyer.setAttribute('aria-hidden', 'true');
+    flyer.appendChild(createSvg(FLYER_PATH, 0, ''));
+    document.body.appendChild(flyer);
+
+    // A soft arc: up and out first, then a glide down into the tab
+    const dx = to.x - from.x;
+    const ctrl = {
+      x: from.x + dx * 0.35 + (dx >= 0 ? 50 : -50),
+      y: Math.max(48, Math.min(from.y, to.y) - 110)
+    };
+    const point = (t) => ({
+      x: (1 - t) * (1 - t) * from.x + 2 * (1 - t) * t * ctrl.x + t * t * to.x,
+      y: (1 - t) * (1 - t) * from.y + 2 * (1 - t) * t * ctrl.y + t * t * to.y
+    });
+    const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+
+    const steps = 28;
+    const frames = [];
+    for (let i = 0; i <= steps; i += 1) {
+      const t = easeInOut(i / steps);
+      const p = point(t);
+      const ahead = point(Math.min(1, t + 0.02));
+      const behind = point(Math.max(0, t - 0.02));
+      let angle = (Math.atan2(ahead.y - behind.y, ahead.x - behind.x) * 180) / Math.PI;
+      // Keep the bird upright when it heads left
+      const flip = Math.abs(angle) > 90 ? -1 : 1;
+      if (flip === -1) angle += 180;
+      angle = Math.max(-35, Math.min(35, angle > 180 ? angle - 360 : angle));
+
+      const progress = i / steps;
+      const scale = progress < 0.2 ? 0.5 + progress * 3 : 1.1 - (progress - 0.2) * 0.7;
+      const opacity = progress < 0.08 ? progress / 0.08 : progress > 0.9 ? (1 - progress) / 0.1 : 1;
+
+      frames.push({
+        transform: `translate(${p.x}px, ${p.y}px) rotate(${angle}deg) scale(${scale * flip}, ${scale})`,
+        opacity
+      });
+    }
+
+    birdsInFlight += 1;
+    const flight = flyer.animate(frames, { duration: 860, easing: 'linear', fill: 'forwards' });
+
+    let landed = false;
+    const land = () => {
+      if (landed) return;
+      landed = true;
+      flyer.remove();
+      birdsInFlight = Math.max(0, birdsInFlight - 1);
+      updateCountersAndTabs();
+      bumpBadge();
+      if (typeof onLand === 'function') onLand();
+    };
+    flight.onfinish = land;
+    flight.oncancel = land;
+    setTimeout(land, 1400); // safety net if the animation is interrupted
+
+    return true;
   }
 
   function removeCardAnimated(birdId) {
@@ -977,7 +1092,7 @@
     const checkBtn = document.createElement('button');
     checkBtn.type = 'button';
     applyCheckButtonStyle(checkBtn, isSpotted, false);
-    checkBtn.addEventListener('click', () => toggleSpotted(bird.id));
+    checkBtn.addEventListener('click', () => toggleSpotted(bird.id, checkBtn));
     card.appendChild(checkBtn);
 
     return card;
@@ -1180,7 +1295,7 @@
     sheet.primary.type = 'button';
     sheet.primary.className = 'vs-primary';
     sheet.primary.addEventListener('click', () => {
-      if (sheet.birdId) toggleSpotted(sheet.birdId);
+      if (sheet.birdId) toggleSpotted(sheet.birdId, sheet.primary);
       if (sheet.primary.getAttribute('aria-pressed') === 'true') ripple(sheet.primary);
     });
 
@@ -1858,8 +1973,10 @@
     const q = searchQuery.trim();
     const shown = currentFilteredBirds.length;
 
-    myListBadgeEl.textContent = numberFormat.format(spottedCount);
-    const hasAny = spottedCount > 0;
+    // While a bird is still in the air, the badge shows the count from before it took off
+    const badgeCount = Math.max(0, spottedCount - birdsInFlight);
+    myListBadgeEl.textContent = numberFormat.format(badgeCount);
+    const hasAny = badgeCount > 0;
     myListBadgeEl.classList.toggle('bg-[#34C759]', hasAny);
     myListBadgeEl.classList.toggle('dark:bg-[#30D158]', hasAny);
     myListBadgeEl.classList.toggle('bg-[#AEAEB2]', !hasAny);
