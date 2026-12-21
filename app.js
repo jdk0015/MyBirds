@@ -215,9 +215,69 @@
         background: var(--vs-fill); color: var(--vs-sub);
         display: flex; align-items: center; justify-content: center;
       }
-      .vs-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; user-select: none; }
+      .vs-hero { max-height: 62vh; }
+      .vs-hero img { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-user-drag: none; user-select: none; }
+      /* The whole bird stays visible: the photo is fitted, never cropped */
+      .vs-hero .vs-hero-photo { object-fit: contain; z-index: 1; }
+      /* A soft, blurred copy of the same photo fills any space around it */
+      .vs-hero .vs-hero-fill {
+        object-fit: cover; transform: scale(1.25); filter: blur(28px) saturate(1.15);
+        opacity: 0; transition: opacity .4s ease;
+      }
+      .vs-hero .vs-hero-fill.is-loaded { opacity: .55; }
+      html.dark .vs-hero .vs-hero-fill.is-loaded { opacity: .4; }
       .vs-hero svg { width: 44px; height: 44px; opacity: .5; }
-      .vs-sheet-title { margin: 18px 0 2px; font-size: 26px; font-weight: 700; letter-spacing: -0.022em; line-height: 1.15; }
+      .vs-sheet-titlerow { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+      .vs-sheet-title { flex: 1; min-width: 0; margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.022em; line-height: 1.15; }
+      .vs-sheet-titlerow + .vs-sheet-sci { margin-top: 2px; }
+
+      /* Song button: play/pause with a thin ring that fills while it plays */
+      .vs-song {
+        position: relative; flex-shrink: 0; width: 40px; height: 40px; padding: 0;
+        border: 0; border-radius: 50%; cursor: pointer;
+        display: flex; align-items: center; justify-content: center;
+        background: var(--vs-fill); color: var(--vs-blue);
+        -webkit-tap-highlight-color: transparent;
+        transition: transform .18s ${EASE_IOS};
+      }
+      .vs-song[hidden] { display: none; }
+      .vs-song:active { transform: scale(0.92); }
+      .vs-song-icon { width: 15px; height: 15px; }
+      .vs-song-ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); pointer-events: none; }
+      .vs-song-ring circle { fill: none; stroke: var(--vs-blue); stroke-width: 2; stroke-linecap: round; opacity: 0; transition: opacity .2s ease; }
+      .vs-song[data-state="playing"] .vs-song-ring circle,
+      .vs-song[data-state="loading"] .vs-song-ring circle { opacity: 1; }
+      .vs-song[data-state="loading"] .vs-song-ring { animation: vs-spin .9s linear infinite; }
+      @keyframes vs-spin { from { transform: rotate(-90deg); } to { transform: rotate(270deg); } }
+      .vs-sheet-credit { display: block; margin-top: 6px; text-align: center; font-size: 12px; color: var(--vs-sub); text-decoration: none; }
+      .vs-sheet-credit[hidden] { display: none; }
+
+      /* Alphabet scrubber: only there while you scroll */
+      .vs-scrubber {
+        position: fixed; right: max(2px, env(safe-area-inset-right, 0px)); z-index: 50;
+        width: 22px; padding: 6px 0; border-radius: 11px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        touch-action: none; user-select: none; -webkit-user-select: none;
+        opacity: 0; pointer-events: none; transition: opacity .25s ease, background-color .2s ease;
+      }
+      .vs-scrubber.is-visible { opacity: 1; pointer-events: auto; }
+      .vs-scrubber.is-active { background: rgba(120, 120, 128, 0.14); }
+      .vs-scrubber span {
+        display: block; width: 100%; text-align: center;
+        height: var(--vs-letter-h, 15px); line-height: var(--vs-letter-h, 15px);
+        font: 600 11px/var(--vs-letter-h, 15px) var(--vs-font); color: var(--vs-blue);
+      }
+      .vs-scrub-bubble {
+        position: fixed; right: 46px; z-index: 51; width: 56px; height: 56px; margin-top: -28px;
+        border-radius: 50%; display: flex; align-items: center; justify-content: center;
+        font: 700 26px/1 var(--vs-font); color: var(--vs-text);
+        background: var(--vs-sheet);
+        -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+        box-shadow: 0 6px 24px rgba(0,0,0,.14), 0 0 0 .5px var(--vs-hair);
+        opacity: 0; transform: scale(.8); pointer-events: none;
+        transition: opacity .15s ease, transform .2s ${EASE_IOS};
+      }
+      .vs-scrub-bubble.is-visible { opacity: 1; transform: scale(1); }
       .vs-sheet-sci { margin: 0; font-size: 15px; font-style: italic; color: var(--vs-sub); }
       .vs-sheet-meta { margin: 10px 0 0; font-size: 13px; color: var(--vs-sub); }
       .vs-sheet-extract { margin: 14px 0 0; font-size: 15px; line-height: 1.55; color: var(--vs-text-2); }
@@ -242,10 +302,10 @@
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .vs-img, .vs-pill-indicator, .vs-toast, .vs-sheet, .vs-backdrop, .vs-ring .vs-ring-fill, .vs-card-main, .vs-primary {
+        .vs-img, .vs-pill-indicator, .vs-toast, .vs-sheet, .vs-backdrop, .vs-ring .vs-ring-fill, .vs-card-main, .vs-primary, .vs-scrubber, .vs-scrub-bubble, .vs-song {
           transition-duration: .01ms !important;
         }
-        .vs-skel { animation: none; }
+        .vs-skel, .vs-song[data-state="loading"] .vs-song-ring { animation: none; }
       }
     `;
     const style = document.createElement('style');
@@ -772,6 +832,7 @@
     if (idx !== -1) {
       currentFilteredBirds.splice(idx, 1);
       if (idx < renderedCount) renderedCount -= 1;
+      updateScrubber();
     }
 
     if (currentFilteredBirds.length === 0) {
@@ -988,6 +1049,7 @@
       } else {
         showEmptyState('Geen vogels in deze categorie', 'Kies een andere categorie of bekijk alle soorten.');
       }
+      updateScrubber();
       updateCountersAndTabs();
       return;
     }
@@ -1004,6 +1066,7 @@
       birdListEl.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
     }
 
+    updateScrubber();
     updateCountersAndTabs();
   }
 
@@ -1022,12 +1085,15 @@
     dragZone: null,
     hero: null,
     heroImg: null,
+    heroFill: null,
     title: null,
     sci: null,
     meta: null,
     extract: null,
     primary: null,
-    link: null
+    link: null,
+    song: null,
+    songCredit: null
   };
 
   function buildSheet() {
@@ -1054,20 +1120,39 @@
     sheet.hero = document.createElement('div');
     sheet.hero.className = 'vs-hero';
     sheet.hero.appendChild(createFallbackBirdSvg(''));
+    sheet.heroFill = document.createElement('img');
+    sheet.heroFill.alt = '';
+    sheet.heroFill.setAttribute('aria-hidden', 'true');
+    sheet.heroFill.decoding = 'async';
+    sheet.heroFill.className = 'vs-hero-fill';
+    sheet.heroFill.draggable = false;
+    sheet.heroFill.addEventListener('load', () => sheet.heroFill.classList.add('is-loaded'));
+    sheet.heroFill.addEventListener('error', () => sheet.heroFill.classList.remove('is-loaded'));
+
     sheet.heroImg = document.createElement('img');
     sheet.heroImg.alt = '';
     sheet.heroImg.decoding = 'async';
-    sheet.heroImg.className = 'vs-img';
+    sheet.heroImg.className = 'vs-img vs-hero-photo';
     sheet.heroImg.draggable = false;
-    sheet.heroImg.addEventListener('load', () => sheet.heroImg.classList.add('is-loaded'));
+    sheet.heroImg.addEventListener('load', () => {
+      sheet.heroImg.classList.add('is-loaded');
+      fitHeroToPhoto();
+    });
     sheet.heroImg.addEventListener('error', () => sheet.heroImg.classList.remove('is-loaded'));
-    sheet.hero.appendChild(sheet.heroImg);
+    sheet.hero.append(sheet.heroFill, sheet.heroImg);
     sheet.dragZone.appendChild(grabber);
     sheet.dragZone.appendChild(sheet.hero);
 
     sheet.title = document.createElement('h2');
     sheet.title.id = 'vs-sheet-title';
     sheet.title.className = 'vs-sheet-title';
+
+    sheet.song = createSongButton();
+    sheet.song.addEventListener('click', toggleSong);
+
+    const titleRow = document.createElement('div');
+    titleRow.className = 'vs-sheet-titlerow';
+    titleRow.append(sheet.title, sheet.song);
 
     sheet.sci = document.createElement('p');
     sheet.sci.className = 'vs-sheet-sci';
@@ -1093,7 +1178,17 @@
     sheet.link.textContent = 'Lees verder op Wikipedia';
     sheet.link.hidden = true;
 
-    sheet.el.append(sheet.dragZone, sheet.title, sheet.sci, sheet.meta, sheet.extract, sheet.primary, sheet.link);
+    sheet.songCredit = document.createElement('a');
+    sheet.songCredit.className = 'vs-sheet-credit';
+    sheet.songCredit.target = '_blank';
+    sheet.songCredit.rel = 'noopener';
+    sheet.songCredit.textContent = 'Geluidsopname via Wikimedia Commons';
+    sheet.songCredit.hidden = true;
+
+    sheet.el.append(
+      sheet.dragZone, titleRow, sheet.sci, sheet.meta, sheet.extract,
+      sheet.primary, sheet.link, sheet.songCredit
+    );
     document.body.append(sheet.backdrop, sheet.el);
 
     setupSheetDrag();
@@ -1141,11 +1236,40 @@
     sheet.dragZone.addEventListener('pointercancel', endDrag);
   }
 
+  /**
+   * Give the photo frame the photo's own shape (between 4:5 portrait and 16:10 landscape),
+   * so portrait shots aren't squeezed into a landscape crop. Outside that range the photo
+   * is fitted and the blurred fill takes the remaining space.
+   */
+  function fitHeroToPhoto() {
+    const w = sheet.heroImg.naturalWidth;
+    const h = sheet.heroImg.naturalHeight;
+    if (!w || !h) return;
+    const ratio = Math.min(1.6, Math.max(0.8, w / h)).toFixed(3);
+    if (sheet.hero.dataset.ratio === ratio) return;
+
+    const before = sheet.hero.offsetHeight;
+    sheet.hero.dataset.ratio = ratio;
+    sheet.hero.style.aspectRatio = ratio;
+    const after = sheet.hero.offsetHeight;
+
+    if (
+      sheet.isOpen && before && after && Math.abs(before - after) > 1 &&
+      !prefersReducedMotion() && typeof sheet.hero.animate === 'function'
+    ) {
+      sheet.hero.animate([{ height: `${before}px` }, { height: `${after}px` }], {
+        duration: 360,
+        easing: EASE_IOS
+      });
+    }
+  }
+
   function setSheetImage(url) {
     if (!url || sheet.heroImg.dataset.src === url) return;
     sheet.heroImg.classList.remove('is-loaded');
     sheet.heroImg.dataset.src = url;
     sheet.heroImg.src = url;
+    sheet.heroFill.src = url;
 
     // Quietly swap in a sharper version once it has loaded
     const sharp = sharperImageUrl(url, SHEET_IMAGE_WIDTH);
@@ -1157,6 +1281,7 @@
       if (sheet.token !== token) return;
       sheet.heroImg.dataset.src = sharp;
       sheet.heroImg.src = sharp;
+      sheet.heroFill.src = sharp;
     };
     pre.src = sharp;
   }
@@ -1225,7 +1350,15 @@
     sheet.heroImg.classList.remove('is-loaded');
     sheet.heroImg.removeAttribute('src');
     delete sheet.heroImg.dataset.src;
+    sheet.heroFill.classList.remove('is-loaded');
+    sheet.heroFill.removeAttribute('src');
+    sheet.hero.style.aspectRatio = '';
+    delete sheet.hero.dataset.ratio;
     sheet.link.hidden = true;
+    stopSong();
+    sheet.song.hidden = true;
+    sheet.songCredit.hidden = true;
+    hideScrubber(true);
     sheet.extract.textContent = '';
     for (const w of ['100%', '94%', '62%']) {
       const bar = document.createElement('span');
@@ -1258,6 +1391,16 @@
       }
       if (summary && summary.thumb && !sheet.heroImg.dataset.src) setSheetImage(summary.thumb);
     });
+
+    findSong(bird).then((song) => {
+      if (sheet.token !== token || !song) return;
+      sheet.song.dataset.src = song.src;
+      sheet.song.hidden = false;
+      if (song.page) {
+        sheet.songCredit.href = song.page;
+        sheet.songCredit.hidden = false;
+      }
+    });
   }
 
   function closeSheet() {
@@ -1267,6 +1410,7 @@
     sheet.backdrop.classList.remove('is-open');
     sheet.el.classList.remove('is-open');
     document.documentElement.style.overflow = '';
+    stopSong();
 
     const focusEl = sheet.returnFocusEl;
     sheet.returnFocusEl = null;
@@ -1279,6 +1423,378 @@
       sheet.el.hidden = true;
       sheet.birdId = null;
     }, prefersReducedMotion() ? 0 : 460);
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Bird song (Wikimedia Commons, no account or key needed)             */
+  /* ------------------------------------------------------------------ */
+
+  const songCache = new Map();
+  const SONG_RING_C = 2 * Math.PI * 19;
+  const PLAY_ICON = '<path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2Z" fill="currentColor" stroke="none" />';
+  const PAUSE_ICON =
+    '<rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none" />' +
+    '<rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none" />';
+
+  let songAudio = null;
+  let songFrame = 0;
+  let audioProbe = null;
+
+  function createSongButton() {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'vs-song';
+    btn.hidden = true;
+
+    const ns = 'http://www.w3.org/2000/svg';
+    const ring = document.createElementNS(ns, 'svg');
+    ring.setAttribute('viewBox', '0 0 40 40');
+    ring.setAttribute('class', 'vs-song-ring');
+    ring.setAttribute('aria-hidden', 'true');
+    const circle = document.createElementNS(ns, 'circle');
+    circle.setAttribute('cx', '20');
+    circle.setAttribute('cy', '20');
+    circle.setAttribute('r', '19');
+    circle.setAttribute('stroke-dasharray', String(SONG_RING_C));
+    circle.setAttribute('stroke-dashoffset', String(SONG_RING_C));
+    ring.appendChild(circle);
+
+    btn.appendChild(ring);
+    btn.appendChild(createSvg(PLAY_ICON, 0, 'vs-song-icon'));
+    btn.dataset.state = 'idle';
+    btn.setAttribute('aria-label', 'Speel de zang af');
+    return btn;
+  }
+
+  function setSongState(state) {
+    const btn = sheet.song;
+    if (!btn || btn.dataset.state === state) return;
+    btn.dataset.state = state;
+    const icon = btn.querySelector('.vs-song-icon');
+    icon.innerHTML = state === 'idle' ? PLAY_ICON : PAUSE_ICON;
+    btn.setAttribute('aria-label', state === 'idle' ? 'Speel de zang af' : 'Pauzeer de zang');
+    if (state === 'loading') setSongProgress(0.25);
+  }
+
+  function setSongProgress(fraction) {
+    const circle = sheet.song && sheet.song.querySelector('.vs-song-ring circle');
+    if (circle) circle.setAttribute('stroke-dashoffset', String(SONG_RING_C * (1 - fraction)));
+  }
+
+  function tickSongProgress() {
+    cancelAnimationFrame(songFrame);
+    const step = () => {
+      if (!songAudio || songAudio.paused) return;
+      if (songAudio.duration > 0 && sheet.song.dataset.state === 'playing') {
+        setSongProgress(songAudio.currentTime / songAudio.duration);
+      }
+      songFrame = requestAnimationFrame(step);
+    };
+    songFrame = requestAnimationFrame(step);
+  }
+
+  function ensureAudio() {
+    if (songAudio) return songAudio;
+    songAudio = new Audio();
+    songAudio.preload = 'none';
+    songAudio.addEventListener('playing', () => {
+      setSongState('playing');
+      tickSongProgress();
+    });
+    songAudio.addEventListener('waiting', () => setSongState('loading'));
+    songAudio.addEventListener('pause', () => {
+      cancelAnimationFrame(songFrame);
+      setSongState('idle');
+    });
+    songAudio.addEventListener('ended', () => {
+      songAudio.currentTime = 0;
+      setSongProgress(0);
+    });
+    songAudio.addEventListener('error', () => {
+      if (!songAudio.getAttribute('src')) return;
+      cancelAnimationFrame(songFrame);
+      setSongState('idle');
+      setSongProgress(0);
+      if (sheet.isOpen) showToast('Deze opname kan niet worden afgespeeld');
+    });
+    return songAudio;
+  }
+
+  function toggleSong() {
+    const src = sheet.song.dataset.src;
+    if (!src) return;
+    const audio = ensureAudio();
+    haptic();
+
+    if (!audio.paused) {
+      audio.pause();
+      return;
+    }
+    if (audio.dataset.src !== src) {
+      audio.dataset.src = src;
+      audio.src = src;
+      setSongProgress(0);
+    }
+    setSongState('loading');
+    const played = audio.play();
+    if (played && typeof played.catch === 'function') {
+      played.catch(() => {
+        setSongState('idle');
+        setSongProgress(0);
+      });
+    }
+  }
+
+  function stopSong() {
+    cancelAnimationFrame(songFrame);
+    if (songAudio) {
+      songAudio.pause();
+      songAudio.removeAttribute('src');
+      delete songAudio.dataset.src;
+      songAudio.load();
+    }
+    if (sheet.song) {
+      setSongState('idle');
+      setSongProgress(0);
+      delete sheet.song.dataset.src;
+    }
+  }
+
+  function canPlayType(type) {
+    if (!type) return false;
+    if (!audioProbe) audioProbe = document.createElement('audio');
+    return audioProbe.canPlayType(type) !== '';
+  }
+
+  /** Prefer MP3 (works everywhere, also on iPhone), then anything this browser can play. */
+  function pickPlayableSource(info) {
+    if (!info) return null;
+    const derivatives = Array.isArray(info.derivatives) ? info.derivatives : [];
+    if (info.mime === 'audio/mpeg') return info.url;
+    const mp3 = derivatives.find((d) => /audio\/mpeg/.test(d.type || ''));
+    if (mp3) return mp3.src;
+    if (canPlayType(info.mime)) return info.url;
+    const other = derivatives.find((d) => canPlayType(d.type));
+    return other ? other.src : null;
+  }
+
+  async function findSong(bird) {
+    if (songCache.has(bird.id)) return songCache.get(bird.id);
+
+    const sci = bird.scientificName.trim();
+    const params = new URLSearchParams({
+      action: 'query',
+      format: 'json',
+      origin: '*',
+      generator: 'search',
+      gsrnamespace: '6',
+      gsrlimit: '15',
+      gsrsearch: `"${sci}" filetype:audio`,
+      prop: 'videoinfo',
+      viprop: 'url|mime|derivatives'
+    });
+
+    try {
+      const res = await fetch(`https://commons.wikimedia.org/w/api.php?${params.toString()}`);
+      if (!res.ok) return null; // not cached, so it retries next time
+      const data = await res.json();
+      const pages = Object.values((data && data.query && data.query.pages) || {});
+      const sciNorm = normalizeText(sci).replace(/[\s_]+/g, ' ');
+
+      const candidates = [];
+      for (const page of pages) {
+        const title = normalizeText(page.title || '').replace(/[\s_]+/g, ' ');
+        if (!title.includes(sciNorm)) continue; // only recordings of this species
+        const info = page.videoinfo && page.videoinfo[0];
+        const src = pickPlayableSource(info);
+        if (!src) continue;
+        let score = typeof page.index === 'number' ? page.index : 50;
+        if (/\b(song|zang|gesang|chant|canto)\b/.test(title)) score -= 100; // song before calls
+        if (/\b(call|calls|roep|alarm|flight)\b/.test(title)) score += 20;
+        candidates.push({ src, page: info.descriptionurl || null, score });
+      }
+
+      candidates.sort((a, b) => a.score - b.score);
+      const result = candidates.length ? { src: candidates[0].src, page: candidates[0].page } : null;
+      songCache.set(bird.id, result);
+      return result;
+    } catch {
+      return null;
+    }
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Alphabet scrubber                                                   */
+  /* ------------------------------------------------------------------ */
+
+  const scrub = {
+    el: null,
+    bubble: null,
+    letters: [],
+    indexByLetter: new Map(),
+    enabled: false,
+    active: false,
+    current: null,
+    hideTimer: 0
+  };
+
+  function buildScrubber() {
+    scrub.el = document.createElement('div');
+    scrub.el.className = 'vs-scrubber';
+    scrub.el.setAttribute('aria-hidden', 'true'); // a touch shortcut; the list itself stays fully accessible
+
+    scrub.bubble = document.createElement('div');
+    scrub.bubble.className = 'vs-scrub-bubble';
+    scrub.bubble.setAttribute('aria-hidden', 'true');
+
+    document.body.append(scrub.el, scrub.bubble);
+
+    scrub.el.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      scrub.active = true;
+      scrub.current = null;
+      clearTimeout(scrub.hideTimer);
+      scrub.el.classList.add('is-active');
+      scrub.el.setPointerCapture(e.pointerId);
+      handleScrub(e.clientY);
+    });
+    scrub.el.addEventListener('pointermove', (e) => {
+      if (scrub.active) handleScrub(e.clientY);
+    });
+    const end = () => {
+      if (!scrub.active) return;
+      scrub.active = false;
+      scrub.current = null;
+      scrub.el.classList.remove('is-active');
+      scrub.bubble.classList.remove('is-visible');
+      scrub.hideTimer = setTimeout(() => hideScrubber(), 1000);
+    };
+    scrub.el.addEventListener('pointerup', end);
+    scrub.el.addEventListener('pointercancel', end);
+
+    window.addEventListener('scroll', showScrubber, { passive: true });
+    window.addEventListener('resize', () => {
+      if (scrub.el.classList.contains('is-visible')) layoutScrubber();
+    });
+  }
+
+  function letterOf(bird) {
+    const c = bird._nameNorm.charAt(0).toUpperCase();
+    return c >= 'A' && c <= 'Z' ? c : '#';
+  }
+
+  function updateScrubber() {
+    if (!scrub.el) return;
+    const letters = [];
+    const indexByLetter = new Map();
+
+    // Only for the plain alphabetical list; search results are ranked by relevance
+    if (!searchQuery.trim() && currentFilteredBirds.length >= 25) {
+      currentFilteredBirds.forEach((bird, i) => {
+        const l = letterOf(bird);
+        if (!indexByLetter.has(l)) {
+          indexByLetter.set(l, i);
+          letters.push(l);
+        }
+      });
+    }
+
+    scrub.indexByLetter = indexByLetter;
+    scrub.enabled = letters.length >= 4;
+
+    if (letters.join('') !== scrub.letters.join('')) {
+      scrub.letters = letters;
+      scrub.el.textContent = '';
+      for (const l of letters) {
+        const span = document.createElement('span');
+        span.dataset.letter = l;
+        span.textContent = l;
+        scrub.el.appendChild(span);
+      }
+    }
+
+    if (!scrub.enabled) hideScrubber(true);
+  }
+
+  function findPositionedAncestor(el, positions) {
+    let node = el;
+    while (node && node !== document.body && node !== document.documentElement) {
+      if (positions.includes(getComputedStyle(node).position)) return node;
+      node = node.parentElement;
+    }
+    return null;
+  }
+
+  function getHeaderBottom() {
+    const header = findPositionedAncestor(searchInput, ['sticky', 'fixed']);
+    return header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+  }
+
+  function getTabBarHeight() {
+    const bar = findPositionedAncestor(tabDiscoverBtn, ['fixed', 'sticky']);
+    return bar ? Math.max(0, window.innerHeight - bar.getBoundingClientRect().top) : 0;
+  }
+
+  function layoutScrubber() {
+    const top = getHeaderBottom() + 8;
+    const bottom = getTabBarHeight() + 8;
+    scrub.el.style.top = `${top}px`;
+    scrub.el.style.bottom = `${bottom}px`;
+    const available = window.innerHeight - top - bottom - 12;
+    const perLetter = Math.max(9, Math.min(16, available / Math.max(1, scrub.letters.length)));
+    scrub.el.style.setProperty('--vs-letter-h', `${perLetter}px`);
+  }
+
+  function showScrubber() {
+    if (!scrub.el || !scrub.enabled || sheet.isOpen) return;
+    if (!scrub.el.classList.contains('is-visible')) {
+      layoutScrubber();
+      scrub.el.classList.add('is-visible');
+    }
+    clearTimeout(scrub.hideTimer);
+    if (!scrub.active) scrub.hideTimer = setTimeout(() => hideScrubber(), 1400);
+  }
+
+  function hideScrubber(force) {
+    if (!scrub.el || (scrub.active && !force)) return;
+    clearTimeout(scrub.hideTimer);
+    scrub.el.classList.remove('is-visible', 'is-active');
+    scrub.bubble.classList.remove('is-visible');
+    if (force) scrub.active = false;
+  }
+
+  function handleScrub(y) {
+    const spans = scrub.el.children;
+    if (!spans.length) return;
+    let pick = spans[spans.length - 1];
+    for (const span of spans) {
+      if (y < span.getBoundingClientRect().bottom) {
+        pick = span;
+        break;
+      }
+    }
+
+    const rect = pick.getBoundingClientRect();
+    const letter = pick.dataset.letter;
+    scrub.bubble.textContent = letter;
+    scrub.bubble.style.top = `${rect.top + rect.height / 2}px`;
+    scrub.bubble.classList.add('is-visible');
+
+    if (letter !== scrub.current) {
+      scrub.current = letter;
+      haptic();
+      jumpToLetter(letter);
+    }
+  }
+
+  function jumpToLetter(letter) {
+    const idx = scrub.indexByLetter.get(letter);
+    if (idx === undefined) return;
+    while (renderedCount <= idx && renderedCount < currentFilteredBirds.length) appendNextBatch();
+    const card = findCard(currentFilteredBirds[idx].id);
+    if (!card) return;
+    const y = card.getBoundingClientRect().top + window.scrollY - getHeaderBottom() - 10;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
   }
 
   /* ------------------------------------------------------------------ */
@@ -1433,6 +1949,7 @@
 
   async function init() {
     injectStyles();
+    buildScrubber();
     initTheme();
     bindEvents();
     updateCountersAndTabs();
