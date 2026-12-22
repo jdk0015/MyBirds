@@ -2060,6 +2060,37 @@
     tabMyListBtn.addEventListener('click', () => switchTab('mylist'));
   }
 
+  /* ------------------------------------------------------------------ */
+  /* Launch: the first rows settle in one by one, like birds on a wire    */
+  /* ------------------------------------------------------------------ */
+
+  function landCardsOnLaunch() {
+    if (prefersReducedMotion() || typeof birdListEl.animate !== 'function') return;
+
+    const viewportBottom = window.innerHeight;
+    const cards = [];
+    for (const card of birdListEl.children) {
+      if (card.getBoundingClientRect().top > viewportBottom) break;
+      cards.push(card);
+    }
+
+    cards.forEach((card, i) => {
+      card.animate(
+        [
+          { opacity: 0, transform: 'translateY(-12px)' },
+          { opacity: 1, transform: 'translateY(1.5px)', offset: 0.7 },
+          { opacity: 1, transform: 'translateY(0)' }
+        ],
+        {
+          duration: 460,
+          delay: 60 + i * 45,
+          easing: 'cubic-bezier(0.25, 0.8, 0.3, 1)',
+          fill: 'backwards' // stays hidden until its turn
+        }
+      );
+    });
+  }
+
   async function init() {
     injectStyles();
     buildScrubber();
@@ -2089,6 +2120,7 @@
 
       renderCategoryPills();
       renderList();
+      landCardsOnLaunch();
     } catch (err) {
       headerStatusEl.textContent = 'Fout bij laden';
       showEmptyState(
